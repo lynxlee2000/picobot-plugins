@@ -246,6 +246,66 @@
       "icon": "assets/icon.svg"
     },
     {
+      "name": "wind",
+      "displayName": "Wind",
+      "description": "Monitor wind farm SCADA metrics and trends, inspect turbine subsystems and active alarms, manage alarm rules, and handle disposition todos and OMS wind mechanical work tickets via Streamable HTTP MCP.",
+      "version": "1.0.0",
+      "author": {
+        "name": "PicoBot",
+        "url": "https://github.com/lynxlee2000/picobot-plugins"
+      },
+      "homepage": "https://github.com/lynxlee2000/picobot-plugins/tree/main/plugins/wind",
+      "repository": "https://github.com/lynxlee2000/picobot-plugins",
+      "license": "MIT",
+      "keywords": [
+        "wind",
+        "wesi",
+        "新易智巡",
+        "风机",
+        "风电",
+        "风场",
+        "scada",
+        "指标",
+        "监控",
+        "专项监测",
+        "告警",
+        "告警规则",
+        "处置待办",
+        "工作票",
+        "oms",
+        "turbine",
+        "metrics",
+        "alarms",
+        "work-ticket",
+        "promql",
+        "mcp"
+      ],
+      "extensions": {
+        "com.sipeed.picoclaw": {
+          "example_prompts": [
+            "Show the wind farm overview and summarize all currently active SCADA alarms by turbine and severity.",
+            "Inspect turbine 3 subsystem readings (SCADA Web, fire, bolt, CMS vibration) and list any active subsystem alarms.",
+            "Search gearbox-related SCADA indicators and check the 24-hour trend for turbine 13.",
+            "List my open disposition todos and OMS-linked wind mechanical work tickets."
+          ],
+          "example_prompts_i18n": {
+            "zh-Hans": [
+              "查看当前风场运行概览，并按机组和告警颜色汇总触发中的 SCADA 告警。",
+              "查询 3 号机组的专项监测数据（SCADA Web、消防、螺栓、CMS 振动）和当前专项告警。",
+              "搜索齿轮箱相关的 SCADA 指标，并查看 13 号机组最近 24 小时的变化趋势。",
+              "查看当前处置待办统计，以及我名下已关联 OMS 的风力机械工作票状态。"
+            ]
+          }
+        }
+      },
+      "transports": [
+        "streamable-http"
+      ],
+      "source": "./plugins/wind",
+      "category": "Developer Tools",
+      "icon": "assets/icon.svg"
+    },
+    {
       "name": "context7",
       "displayName": "Context7",
       "description": "Look up version-specific library documentation and code samples.",

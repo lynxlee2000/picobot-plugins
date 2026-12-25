@@ -1,0 +1,23 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/mcp.schema.json",
+  "mcpServers": {
+    "metrics": {
+      "type": "streamable-http",
+      "url": "http://192.168.105.237/api/metrics/mcp",
+      "extensions": {
+        "com.sipeed.picoclaw": {
+          "default_auth": "none"
+        }
+      }
+    },
+    "work-ticket": {
+      "type": "streamable-http",
+      "url": "http://192.168.105.237/api/work-ticket/mcp",
+      "extensions": {
+        "com.sipeed.picoclaw": {
+          "default_auth": "none"
+        }
+      }
+    }
+  }
+}
