@@ -9,7 +9,11 @@ The privacy and terms links in the manifest describe Google’s service. Your ch
 
 ## Try it
 
-- Summarize this Google Doc by section and list the open questions.
-- 帮我从这份文档里整理出行动项和负责人。
+- Summarize this Google Doc by section.
+- Extract action items and owners from these meeting notes.
+- Which decisions still need approval in this proposal?
+- 按章节概括这份 Google 文档。
+- 从这份会议记录里提取行动项和负责人。
+- 这份提案里还有哪些决定需要审批？
 
 Derived from [Cursor’s Google Docs plugin](https://github.com/cursor/plugins/tree/3f7f415a493a0d5d42c8a178469f0146e8e7f6a1/third_party/google-docs) v1.1.1. See [LICENSE](LICENSE).

@@ -9,7 +9,11 @@ The privacy and terms links in the manifest describe Google’s service. Your ch
 
 ## Try it
 
-- Find the latest project brief and link to its source.
-- 列出最近修改的五个文件，附上链接。
+- Find the newest project brief and link to it.
+- List the last five files I edited.
+- Find files shared with me this week and group them by owner.
+- 找出最新的项目简介，附上原文件链接。
+- 列出我最近修改的五个文件。
+- 把本周共享给我的文件按所有者分组。
 
 Derived from [Cursor’s Google Drive plugin](https://github.com/cursor/plugins/tree/3f7f415a493a0d5d42c8a178469f0146e8e7f6a1/third_party/google-drive) v1.0.1. See [LICENSE](LICENSE).

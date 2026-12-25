@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
   "name": "google-slides",
   "displayName": "Google Slides",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Review presentations and turn slides into concise speaker notes.",
   "author": {
     "name": "PicoBot",
@@ -26,9 +26,17 @@
   "extensions": {
     "com.sipeed.picoclaw": {
       "example_prompts": [
-        "Review this presentation and flag claims that need evidence.",
-        "把这份演示文稿整理成逐页演讲提纲。"
-      ]
+        "Flag claims that need more evidence in this presentation.",
+        "Write a short talk track for each slide.",
+        "Help me cut this deck down to a five-minute talk."
+      ],
+      "example_prompts_i18n": {
+        "zh-Hans": [
+          "找出这份演示里缺少数据支撑的结论。",
+          "把这份演示文稿整理成逐页演讲提纲。",
+          "帮我把这份幻灯片精简成五分钟的演讲。"
+        ]
+      }
     }
   }
 }

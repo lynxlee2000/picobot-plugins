@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
   "name": "google-docs",
   "displayName": "Google Docs",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Read documents and extract decisions, questions and next steps.",
   "author": {
     "name": "PicoBot",
@@ -26,9 +26,17 @@
   "extensions": {
     "com.sipeed.picoclaw": {
       "example_prompts": [
-        "Summarize this Google Doc by section and list the open questions.",
-        "帮我从这份文档里整理出行动项和负责人。"
-      ]
+        "Summarize this Google Doc by section.",
+        "Extract action items and owners from these meeting notes.",
+        "Which decisions still need approval in this proposal?"
+      ],
+      "example_prompts_i18n": {
+        "zh-Hans": [
+          "按章节概括这份 Google 文档。",
+          "从这份会议记录里提取行动项和负责人。",
+          "这份提案里还有哪些决定需要审批？"
+        ]
+      }
     }
   }
 }

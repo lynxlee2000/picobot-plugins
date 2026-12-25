@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
   "name": "gmail",
   "displayName": "Gmail",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Search and summarize mail, then send messages you approve.",
   "author": {
     "name": "PicoBot",
@@ -26,8 +26,16 @@
     "com.sipeed.picoclaw": {
       "example_prompts": [
         "Summarize unread mail from this week and flag deadlines.",
-        "帮我整理今天收到的邮件，列出需要我回复的事项。"
-      ]
+        "Which conversations are still waiting for my reply?",
+        "Find the latest shipment confirmation and its tracking link."
+      ],
+      "example_prompts_i18n": {
+        "zh-Hans": [
+          "整理本周未读邮件，把有截止日期的排在前面。",
+          "找出最近三天还在等我回复的邮件。",
+          "找一下最近的发货通知，把物流单号和查询链接发给我。"
+        ]
+      }
     }
   }
 }

@@ -8,7 +8,7 @@
       "name": "gmail",
       "displayName": "Gmail",
       "description": "Search and summarize mail, then send messages you approve.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": {
         "name": "PicoBot",
         "url": "https://github.com/lynxlee2000/picobot-plugins"
@@ -25,6 +25,24 @@
         "google-workspace",
         "邮件"
       ],
+      "privacyPolicyUrl": "https://policies.google.com/privacy",
+      "termsOfServiceUrl": "https://policies.google.com/terms",
+      "extensions": {
+        "com.sipeed.picoclaw": {
+          "example_prompts": [
+            "Summarize unread mail from this week and flag deadlines.",
+            "Which conversations are still waiting for my reply?",
+            "Find the latest shipment confirmation and its tracking link."
+          ],
+          "example_prompts_i18n": {
+            "zh-Hans": [
+              "整理本周未读邮件，把有截止日期的排在前面。",
+              "找出最近三天还在等我回复的邮件。",
+              "找一下最近的发货通知，把物流单号和查询链接发给我。"
+            ]
+          }
+        }
+      },
       "transports": [
         "streamable-http"
       ],
@@ -36,7 +54,7 @@
       "name": "google-calendar",
       "displayName": "Google Calendar",
       "description": "Review meetings, spot conflicts and find time between events.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": {
         "name": "PicoBot",
         "url": "https://github.com/lynxlee2000/picobot-plugins"
@@ -54,6 +72,24 @@
         "google-workspace",
         "日历"
       ],
+      "privacyPolicyUrl": "https://policies.google.com/privacy",
+      "termsOfServiceUrl": "https://policies.google.com/terms",
+      "extensions": {
+        "com.sipeed.picoclaw": {
+          "example_prompts": [
+            "Where do my meetings overlap tomorrow?",
+            "Find an open hour on my calendar this week.",
+            "Which meetings next Monday have no joining link?"
+          ],
+          "example_prompts_i18n": {
+            "zh-Hans": [
+              "明天的会议有没有时间冲突？",
+              "查一下这周有哪些时间适合开一小时的会。",
+              "下周一的会议里，哪些还没附上入会链接？"
+            ]
+          }
+        }
+      },
       "transports": [
         "streamable-http"
       ],
@@ -65,7 +101,7 @@
       "name": "google-docs",
       "displayName": "Google Docs",
       "description": "Read documents and extract decisions, questions and next steps.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": {
         "name": "PicoBot",
         "url": "https://github.com/lynxlee2000/picobot-plugins"
@@ -83,6 +119,24 @@
         "google-workspace",
         "文档"
       ],
+      "privacyPolicyUrl": "https://policies.google.com/privacy",
+      "termsOfServiceUrl": "https://policies.google.com/terms",
+      "extensions": {
+        "com.sipeed.picoclaw": {
+          "example_prompts": [
+            "Summarize this Google Doc by section.",
+            "Extract action items and owners from these meeting notes.",
+            "Which decisions still need approval in this proposal?"
+          ],
+          "example_prompts_i18n": {
+            "zh-Hans": [
+              "按章节概括这份 Google 文档。",
+              "从这份会议记录里提取行动项和负责人。",
+              "这份提案里还有哪些决定需要审批？"
+            ]
+          }
+        }
+      },
       "transports": [
         "streamable-http"
       ],
@@ -94,7 +148,7 @@
       "name": "google-drive",
       "displayName": "Google Drive",
       "description": "Find files across Drive and read their contents and metadata.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": {
         "name": "PicoBot",
         "url": "https://github.com/lynxlee2000/picobot-plugins"
@@ -112,6 +166,24 @@
         "google-workspace",
         "云端硬盘"
       ],
+      "privacyPolicyUrl": "https://policies.google.com/privacy",
+      "termsOfServiceUrl": "https://policies.google.com/terms",
+      "extensions": {
+        "com.sipeed.picoclaw": {
+          "example_prompts": [
+            "Find the newest project brief and link to it.",
+            "List the last five files I edited.",
+            "Find files shared with me this week and group them by owner."
+          ],
+          "example_prompts_i18n": {
+            "zh-Hans": [
+              "找出最新的项目简介，附上原文件链接。",
+              "列出我最近修改的五个文件。",
+              "把本周共享给我的文件按所有者分组。"
+            ]
+          }
+        }
+      },
       "transports": [
         "streamable-http"
       ],
@@ -123,7 +195,7 @@
       "name": "google-sheets",
       "displayName": "Google Sheets",
       "description": "Read spreadsheet ranges and compare values across tabs.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": {
         "name": "PicoBot",
         "url": "https://github.com/lynxlee2000/picobot-plugins"
@@ -141,6 +213,24 @@
         "google-workspace",
         "电子表格"
       ],
+      "privacyPolicyUrl": "https://policies.google.com/privacy",
+      "termsOfServiceUrl": "https://policies.google.com/terms",
+      "extensions": {
+        "com.sipeed.picoclaw": {
+          "example_prompts": [
+            "Compare monthly sales by region in this sheet.",
+            "Check this table for duplicates and missing values.",
+            "Which categories are over budget in this spreadsheet?"
+          ],
+          "example_prompts_i18n": {
+            "zh-Hans": [
+              "对比这张表里各地区本月和上月的销售额。",
+              "检查这份表格中是否有重复项或缺失值。",
+              "看一下这张预算表，哪些类别已经超支？"
+            ]
+          }
+        }
+      },
       "transports": [
         "streamable-http"
       ],
@@ -152,7 +242,7 @@
       "name": "google-slides",
       "displayName": "Google Slides",
       "description": "Review presentations and turn slides into concise speaker notes.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": {
         "name": "PicoBot",
         "url": "https://github.com/lynxlee2000/picobot-plugins"
@@ -170,6 +260,24 @@
         "google-workspace",
         "幻灯片"
       ],
+      "privacyPolicyUrl": "https://policies.google.com/privacy",
+      "termsOfServiceUrl": "https://policies.google.com/terms",
+      "extensions": {
+        "com.sipeed.picoclaw": {
+          "example_prompts": [
+            "Flag claims that need more evidence in this presentation.",
+            "Write a short talk track for each slide.",
+            "Help me cut this deck down to a five-minute talk."
+          ],
+          "example_prompts_i18n": {
+            "zh-Hans": [
+              "找出这份演示里缺少数据支撑的结论。",
+              "把这份演示文稿整理成逐页演讲提纲。",
+              "帮我把这份幻灯片精简成五分钟的演讲。"
+            ]
+          }
+        }
+      },
       "transports": [
         "streamable-http"
       ],

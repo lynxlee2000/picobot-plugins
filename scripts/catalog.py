@@ -18,6 +18,18 @@ for folder in sorted((ROOT / 'plugins').iterdir()):
     icon = next((folder / 'assets').glob('icon.*'))
     item = {k: manifest[k] for k in ('name', 'displayName', 'description', 'version',
             'author', 'homepage', 'repository', 'license', 'keywords')}
+    for key in ('privacyPolicyUrl', 'termsOfServiceUrl'):
+        if key in manifest:
+            item[key] = manifest[key]
+    ext = manifest.get('extensions', {}).get('com.sipeed.picoclaw', {})
+    preview = {key: ext[key] for key in ('example_prompts', 'example_prompts_i18n') if key in ext}
+    if preview:
+        variants = [preview.get('example_prompts', []), *preview.get('example_prompts_i18n', {}).values()]
+        for prompts in variants:
+            if not isinstance(prompts, list) or len(prompts) > 6 or any(
+                    not isinstance(p, str) or not 1 <= len(p.strip()) <= 400 for p in prompts):
+                raise ValueError(f'Invalid example prompts for {name}')
+        item['extensions'] = {'com.sipeed.picoclaw': preview}
     if (folder / 'mcp.json').exists():
         servers = json.loads((folder / 'mcp.json').read_text())['mcpServers']
         if not servers:

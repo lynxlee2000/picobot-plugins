@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
   "name": "google-drive",
   "displayName": "Google Drive",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Find files across Drive and read their contents and metadata.",
   "author": {
     "name": "PicoBot",
@@ -26,9 +26,17 @@
   "extensions": {
     "com.sipeed.picoclaw": {
       "example_prompts": [
-        "Find the latest project brief and link to its source.",
-        "列出最近修改的五个文件，附上链接。"
-      ]
+        "Find the newest project brief and link to it.",
+        "List the last five files I edited.",
+        "Find files shared with me this week and group them by owner."
+      ],
+      "example_prompts_i18n": {
+        "zh-Hans": [
+          "找出最新的项目简介，附上原文件链接。",
+          "列出我最近修改的五个文件。",
+          "把本周共享给我的文件按所有者分组。"
+        ]
+      }
     }
   }
 }
