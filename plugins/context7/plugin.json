@@ -1,0 +1,42 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "context7",
+  "displayName": "Context7",
+  "description": "Look up version-specific library documentation and code samples.",
+  "version": "1.0.0",
+  "author": {
+    "name": "PicoBot",
+    "url": "https://github.com/lynxlee2000/picobot-plugins"
+  },
+  "homepage": "https://github.com/lynxlee2000/picobot-plugins/tree/main/plugins/context7",
+  "repository": "https://github.com/lynxlee2000/picobot-plugins",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://context7.com/privacy",
+  "termsOfServiceUrl": "https://context7.com/terms",
+  "keywords": [
+    "context7",
+    "开发文档",
+    "SDK",
+    "示例",
+    "library",
+    "documentation",
+    "upstash",
+    "mcp"
+  ],
+  "extensions": {
+    "com.sipeed.picoclaw": {
+      "example_prompts": [
+        "Find the nested route syntax for my version of React Router.",
+        "Explain transaction handling using the SQLAlchemy 2 docs.",
+        "Find a streaming response example for my FastAPI version."
+      ],
+      "example_prompts_i18n": {
+        "zh-Hans": [
+          "查一下我当前版本的 React Router 怎么写嵌套路由。",
+          "用官方文档说明 SQLAlchemy 2 的事务怎么管理。",
+          "找一个符合当前版本的 FastAPI 流式响应示例。"
+        ]
+      }
+    }
+  }
+}

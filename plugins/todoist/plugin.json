@@ -1,0 +1,41 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "todoist",
+  "displayName": "Todoist",
+  "description": "Plan your day, break projects into tasks and review overdue work.",
+  "version": "1.0.0",
+  "author": {
+    "name": "PicoBot",
+    "url": "https://github.com/lynxlee2000/picobot-plugins"
+  },
+  "homepage": "https://github.com/lynxlee2000/picobot-plugins/tree/main/plugins/todoist",
+  "repository": "https://github.com/lynxlee2000/picobot-plugins",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://www.todoist.com/privacy",
+  "termsOfServiceUrl": "https://www.todoist.com/terms",
+  "keywords": [
+    "todoist",
+    "任务",
+    "待办",
+    "清单",
+    "todo",
+    "planning",
+    "mcp"
+  ],
+  "extensions": {
+    "com.sipeed.picoclaw": {
+      "example_prompts": [
+        "Order today's tasks by priority and estimated effort.",
+        "Suggest which tasks overdue by a week could be rescheduled.",
+        "Draft a set of assignable subtasks for this release."
+      ],
+      "example_prompts_i18n": {
+        "zh-Hans": [
+          "把今天到期的任务按优先级和预计耗时排个顺序。",
+          "找出逾期一周以上的任务，建议哪些可以推迟。",
+          "把这次发布拆成几个可以分派的子任务，先给我看草稿。"
+        ]
+      }
+    }
+  }
+}

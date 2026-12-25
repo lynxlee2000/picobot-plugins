@@ -1,0 +1,42 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "microsoft-learn",
+  "displayName": "Microsoft Learn",
+  "description": "Find Microsoft product documentation, setup steps and official code samples.",
+  "version": "1.0.0",
+  "author": {
+    "name": "PicoBot",
+    "url": "https://github.com/lynxlee2000/picobot-plugins"
+  },
+  "homepage": "https://github.com/lynxlee2000/picobot-plugins/tree/main/plugins/microsoft-learn",
+  "repository": "https://github.com/lynxlee2000/picobot-plugins",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://privacy.microsoft.com/en-us/privacystatement",
+  "termsOfServiceUrl": "https://www.microsoft.com/en-us/servicesagreement",
+  "keywords": [
+    "microsoft",
+    "微软",
+    "Azure",
+    "dotnet",
+    ".NET",
+    "文档",
+    "docs",
+    "mcp"
+  ],
+  "extensions": {
+    "com.sipeed.picoclaw": {
+      "example_prompts": [
+        "Find a minimal ASP.NET Core dependency injection example.",
+        "Walk me through debugging Azure Functions locally.",
+        "Explain cancellation in .NET with official references."
+      ],
+      "example_prompts_i18n": {
+        "zh-Hans": [
+          "找一个 ASP.NET Core 使用依赖注入的最小示例。",
+          "整理 Azure Functions 的本地调试步骤。",
+          "对照官方文档解释 .NET 的异步取消机制。"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "aws-knowledge",
+  "displayName": "AWS Knowledge",
+  "description": "Search AWS documentation and check which services are available in each region.",
+  "version": "1.0.0",
+  "author": {
+    "name": "PicoBot",
+    "url": "https://github.com/lynxlee2000/picobot-plugins"
+  },
+  "homepage": "https://github.com/lynxlee2000/picobot-plugins/tree/main/plugins/aws-knowledge",
+  "repository": "https://github.com/lynxlee2000/picobot-plugins",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://aws.amazon.com/privacy/",
+  "termsOfServiceUrl": "https://aws.amazon.com/terms/",
+  "keywords": [
+    "aws",
+    "云服务",
+    "文档",
+    "区域",
+    "amazon",
+    "cloud",
+    "mcp"
+  ],
+  "extensions": {
+    "com.sipeed.picoclaw": {
+      "example_prompts": [
+        "Compare when to use SQS and EventBridge.",
+        "Check which Asia Pacific regions offer this AWS service.",
+        "Find AWS guidance on reducing Lambda cold starts."
+      ],
+      "example_prompts_i18n": {
+        "zh-Hans": [
+          "对比 SQS 和 EventBridge 适合的业务场景。",
+          "确认这个 AWS 服务在哪些亚太区域可用。",
+          "找出 Lambda 冷启动优化的官方建议。"
+        ]
+      }
+    }
+  }
+}

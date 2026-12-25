@@ -1,0 +1,43 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "huggingface",
+  "displayName": "Hugging Face",
+  "description": "Find model cards, compare datasets and follow machine learning papers.",
+  "version": "1.0.0",
+  "author": {
+    "name": "PicoBot",
+    "url": "https://github.com/lynxlee2000/picobot-plugins"
+  },
+  "homepage": "https://github.com/lynxlee2000/picobot-plugins/tree/main/plugins/huggingface",
+  "repository": "https://github.com/lynxlee2000/picobot-plugins",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://huggingface.co/privacy",
+  "termsOfServiceUrl": "https://huggingface.co/terms-of-service",
+  "keywords": [
+    "huggingface",
+    "模型",
+    "数据集",
+    "论文",
+    "model",
+    "dataset",
+    "research",
+    "AI",
+    "mcp"
+  ],
+  "extensions": {
+    "com.sipeed.picoclaw": {
+      "example_prompts": [
+        "Compare three open embedding models for Chinese retrieval.",
+        "Find multilingual question answering datasets with explicit licenses.",
+        "Find recent papers about accelerating small model inference."
+      ],
+      "example_prompts_i18n": {
+        "zh-Hans": [
+          "对比三个适合中文检索的开源向量模型。",
+          "找几个有明确许可的多语言问答数据集。",
+          "整理最近与小模型推理加速有关的论文。"
+        ]
+      }
+    }
+  }
+}

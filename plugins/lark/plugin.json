@@ -1,0 +1,40 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "lark",
+  "displayName": "Lark",
+  "description": "Search Lark Suite docs and messages for decisions, handoffs and open questions.",
+  "version": "1.0.0",
+  "author": {
+    "name": "PicoBot",
+    "url": "https://github.com/lynxlee2000/picobot-plugins"
+  },
+  "homepage": "https://github.com/lynxlee2000/picobot-plugins/tree/main/plugins/lark",
+  "repository": "https://github.com/lynxlee2000/picobot-plugins",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://www.larksuite.com/privacy",
+  "termsOfServiceUrl": "https://www.larksuite.com/terms",
+  "keywords": [
+    "lark",
+    "文档",
+    "消息",
+    "国际版",
+    "suite",
+    "mcp"
+  ],
+  "extensions": {
+    "com.sipeed.picoclaw": {
+      "example_prompts": [
+        "Which questions from this week's handoffs are still unanswered?",
+        "Write a bilingual summary of the latest product decision document.",
+        "Check the project chat for changes to the release date."
+      ],
+      "example_prompts_i18n": {
+        "zh-Hans": [
+          "找出本周跨时区交接中还没回应的问题。",
+          "把最新的产品决策文档整理成中英文摘要。",
+          "查一下项目群最近提到的上线日期有没有变化。"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "excalidraw",
+  "displayName": "Excalidraw",
+  "description": "Plan editable flowcharts, sequence diagrams and system sketches.",
+  "version": "1.0.0",
+  "author": {
+    "name": "PicoBot",
+    "url": "https://github.com/lynxlee2000/picobot-plugins"
+  },
+  "homepage": "https://github.com/lynxlee2000/picobot-plugins/tree/main/plugins/excalidraw",
+  "repository": "https://github.com/lynxlee2000/picobot-plugins",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://plus.excalidraw.com/privacy-policy",
+  "termsOfServiceUrl": "https://plus.excalidraw.com/terms-of-service",
+  "keywords": [
+    "excalidraw",
+    "白板",
+    "架构图",
+    "流程图",
+    "diagram",
+    "drawing",
+    "mcp"
+  ],
+  "extensions": {
+    "com.sipeed.picoclaw": {
+      "example_prompts": [
+        "Sketch the order lifecycle from checkout to refund.",
+        "Diagram the relationship between a browser, gateway and service.",
+        "Turn these meeting notes into a mind map."
+      ],
+      "example_prompts_i18n": {
+        "zh-Hans": [
+          "把订单从下单到退款的过程画成流程图。",
+          "用一张图解释浏览器、网关和服务之间的关系。",
+          "把这段会议纪要整理成一张思维导图。"
+        ]
+      }
+    }
+  }
+}

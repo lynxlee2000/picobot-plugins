@@ -1,0 +1,42 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "figma",
+  "displayName": "Figma",
+  "description": "Inspect frames, components and design tokens in a linked Figma file.",
+  "version": "1.0.0",
+  "author": {
+    "name": "PicoBot",
+    "url": "https://github.com/lynxlee2000/picobot-plugins"
+  },
+  "homepage": "https://github.com/lynxlee2000/picobot-plugins/tree/main/plugins/figma",
+  "repository": "https://github.com/lynxlee2000/picobot-plugins",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://www.figma.com/legal/privacy/",
+  "termsOfServiceUrl": "https://www.figma.com/legal/tos/",
+  "keywords": [
+    "figma",
+    "设计稿",
+    "界面",
+    "组件",
+    "design",
+    "UI",
+    "prototype",
+    "mcp"
+  ],
+  "extensions": {
+    "com.sipeed.picoclaw": {
+      "example_prompts": [
+        "Extract typography, colors and spacing from this Figma frame.",
+        "Break this screen into reusable components and states.",
+        "Compare the layout and interactions of these two frames."
+      ],
+      "example_prompts_i18n": {
+        "zh-Hans": [
+          "从这个 Figma 页面提取字号、颜色和间距。",
+          "把这个界面拆成可以复用的组件，标明每种状态。",
+          "对比这两个画板，指出布局和交互上的差异。"
+        ]
+      }
+    }
+  }
+}

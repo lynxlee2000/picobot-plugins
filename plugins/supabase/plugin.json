@@ -1,0 +1,41 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "supabase",
+  "displayName": "Supabase",
+  "description": "Inspect schemas and explore database relationships using Supabase read-only mode.",
+  "version": "1.0.0",
+  "author": {
+    "name": "PicoBot",
+    "url": "https://github.com/lynxlee2000/picobot-plugins"
+  },
+  "homepage": "https://github.com/lynxlee2000/picobot-plugins/tree/main/plugins/supabase",
+  "repository": "https://github.com/lynxlee2000/picobot-plugins",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://supabase.com/privacy",
+  "termsOfServiceUrl": "https://supabase.com/terms",
+  "keywords": [
+    "supabase",
+    "数据库",
+    "数据表",
+    "postgres",
+    "sql",
+    "只读",
+    "mcp"
+  ],
+  "extensions": {
+    "com.sipeed.picoclaw": {
+      "example_prompts": [
+        "Map the tables and foreign keys in this development database.",
+        "Which fields could measure new users per week?",
+        "Draft a monthly order count query from the current schema."
+      ],
+      "example_prompts_i18n": {
+        "zh-Hans": [
+          "整理这个开发库里的表和外键关系。",
+          "哪些字段适合用于统计每周新增用户？",
+          "根据现有表结构，写一条按月汇总订单量的查询。"
+        ]
+      }
+    }
+  }
+}

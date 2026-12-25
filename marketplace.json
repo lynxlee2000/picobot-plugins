@@ -51,6 +51,658 @@
       "icon": "assets/icon.svg"
     },
     {
+      "name": "feishu",
+      "displayName": "飞书",
+      "description": "Find Feishu documents and conversations, then trace decisions back to their sources.",
+      "version": "1.0.0",
+      "author": {
+        "name": "PicoBot",
+        "url": "https://github.com/lynxlee2000/picobot-plugins"
+      },
+      "homepage": "https://github.com/lynxlee2000/picobot-plugins/tree/main/plugins/feishu",
+      "repository": "https://github.com/lynxlee2000/picobot-plugins",
+      "license": "MIT",
+      "keywords": [
+        "feishu",
+        "文档",
+        "群聊",
+        "协作",
+        "飞书",
+        "mcp"
+      ],
+      "privacyPolicyUrl": "https://www.feishu.cn/privacy",
+      "termsOfServiceUrl": "https://www.feishu.cn/terms",
+      "extensions": {
+        "com.sipeed.picoclaw": {
+          "example_prompts": [
+            "What did the project group decide this week? Link each decision to its message.",
+            "Turn the latest weekly notes into tasks with owners and due dates.",
+            "Find the latest expense policy and list the required receipts."
+          ],
+          "example_prompts_i18n": {
+            "zh-Hans": [
+              "找出这周项目群里已经敲定的决定，附上原消息链接。",
+              "把最近的周会纪要整理成待办，标明负责人和截止时间。",
+              "查找最新的报销制度，列出需要提交的材料。"
+            ]
+          }
+        }
+      },
+      "transports": [
+        "streamable-http"
+      ],
+      "source": "./plugins/feishu",
+      "category": "Productivity",
+      "icon": "assets/icon.png"
+    },
+    {
+      "name": "notion",
+      "displayName": "Notion",
+      "description": "Search your workspace, compare pages and turn meeting notes into project plans.",
+      "version": "1.0.0",
+      "author": {
+        "name": "PicoBot",
+        "url": "https://github.com/lynxlee2000/picobot-plugins"
+      },
+      "homepage": "https://github.com/lynxlee2000/picobot-plugins/tree/main/plugins/notion",
+      "repository": "https://github.com/lynxlee2000/picobot-plugins",
+      "license": "MIT",
+      "keywords": [
+        "notion",
+        "笔记",
+        "知识库",
+        "wiki",
+        "database",
+        "notes",
+        "mcp"
+      ],
+      "privacyPolicyUrl": "https://www.notion.com/trust/privacy-policy",
+      "termsOfServiceUrl": "https://www.notion.com/terms",
+      "extensions": {
+        "com.sipeed.picoclaw": {
+          "example_prompts": [
+            "Group the product documents updated this week by project.",
+            "Separate decisions from action items in these meeting notes.",
+            "Compare these two specs and flag conflicting acceptance criteria."
+          ],
+          "example_prompts_i18n": {
+            "zh-Hans": [
+              "找出本周更新过的产品文档，按项目整理。",
+              "把这份会议记录里的决定和待办分开列出。",
+              "对照这两份需求文档，标出冲突的验收标准。"
+            ]
+          }
+        }
+      },
+      "transports": [
+        "streamable-http"
+      ],
+      "source": "./plugins/notion",
+      "category": "Productivity",
+      "icon": "assets/icon.svg"
+    },
+    {
+      "name": "github",
+      "displayName": "GitHub",
+      "description": "Review pull requests, issues and releases. Choose Bearer Token in authentication settings for read-only access.",
+      "version": "1.0.0",
+      "author": {
+        "name": "PicoBot",
+        "url": "https://github.com/lynxlee2000/picobot-plugins"
+      },
+      "homepage": "https://github.com/lynxlee2000/picobot-plugins/tree/main/plugins/github",
+      "repository": "https://github.com/lynxlee2000/picobot-plugins",
+      "license": "MIT",
+      "keywords": [
+        "github",
+        "代码",
+        "仓库",
+        "拉取请求",
+        "issues",
+        "pull",
+        "requests",
+        "只读",
+        "令牌",
+        "mcp"
+      ],
+      "privacyPolicyUrl": "https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement",
+      "termsOfServiceUrl": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service",
+      "extensions": {
+        "com.sipeed.picoclaw": {
+          "example_prompts": [
+            "Compare the latest two releases and flag compatibility risks.",
+            "List pull requests awaiting my review, oldest first.",
+            "Review this pull request and identify missing test cases."
+          ],
+          "example_prompts_i18n": {
+            "zh-Hans": [
+              "总结这个仓库最近两个版本的变化，标出兼容性风险。",
+              "列出等我评审的拉取请求，按等待时间排序。",
+              "读一下这个 PR 的改动，列出需要补的测试。"
+            ]
+          }
+        }
+      },
+      "transports": [
+        "streamable-http"
+      ],
+      "source": "./plugins/github",
+      "category": "Developer Tools",
+      "icon": "assets/icon.svg"
+    },
+    {
+      "name": "context7",
+      "displayName": "Context7",
+      "description": "Look up version-specific library documentation and code samples.",
+      "version": "1.0.0",
+      "author": {
+        "name": "PicoBot",
+        "url": "https://github.com/lynxlee2000/picobot-plugins"
+      },
+      "homepage": "https://github.com/lynxlee2000/picobot-plugins/tree/main/plugins/context7",
+      "repository": "https://github.com/lynxlee2000/picobot-plugins",
+      "license": "MIT",
+      "keywords": [
+        "context7",
+        "开发文档",
+        "SDK",
+        "示例",
+        "library",
+        "documentation",
+        "upstash",
+        "mcp"
+      ],
+      "privacyPolicyUrl": "https://context7.com/privacy",
+      "termsOfServiceUrl": "https://context7.com/terms",
+      "extensions": {
+        "com.sipeed.picoclaw": {
+          "example_prompts": [
+            "Find the nested route syntax for my version of React Router.",
+            "Explain transaction handling using the SQLAlchemy 2 docs.",
+            "Find a streaming response example for my FastAPI version."
+          ],
+          "example_prompts_i18n": {
+            "zh-Hans": [
+              "查一下我当前版本的 React Router 怎么写嵌套路由。",
+              "用官方文档说明 SQLAlchemy 2 的事务怎么管理。",
+              "找一个符合当前版本的 FastAPI 流式响应示例。"
+            ]
+          }
+        }
+      },
+      "transports": [
+        "streamable-http"
+      ],
+      "source": "./plugins/context7",
+      "category": "Developer Tools",
+      "icon": "assets/icon.svg"
+    },
+    {
+      "name": "deepwiki",
+      "displayName": "DeepWiki",
+      "description": "Explore the structure and implementation of public GitHub repositories.",
+      "version": "1.0.0",
+      "author": {
+        "name": "PicoBot",
+        "url": "https://github.com/lynxlee2000/picobot-plugins"
+      },
+      "homepage": "https://github.com/lynxlee2000/picobot-plugins/tree/main/plugins/deepwiki",
+      "repository": "https://github.com/lynxlee2000/picobot-plugins",
+      "license": "MIT",
+      "keywords": [
+        "deepwiki",
+        "开源",
+        "代码库",
+        "架构",
+        "源码",
+        "repository",
+        "cognition",
+        "mcp"
+      ],
+      "privacyPolicyUrl": "https://cognition.com/legal/privacy-policy",
+      "termsOfServiceUrl": "https://cognition.com/legal/website-terms-of-use",
+      "extensions": {
+        "com.sipeed.picoclaw": {
+          "example_prompts": [
+            "Trace how golang/go handles an incoming HTTP request.",
+            "Map the persistence modules in redis/redis.",
+            "Suggest a reading order for someone new to vuejs/core."
+          ],
+          "example_prompts_i18n": {
+            "zh-Hans": [
+              "帮我梳理 golang/go 中 HTTP 请求的处理流程。",
+              "介绍一下 redis/redis 里持久化有关的核心模块。",
+              "刚接触 vuejs/core，建议按什么顺序读源码？"
+            ]
+          }
+        }
+      },
+      "transports": [
+        "streamable-http"
+      ],
+      "source": "./plugins/deepwiki",
+      "category": "Developer Tools",
+      "icon": "assets/icon.svg"
+    },
+    {
+      "name": "figma",
+      "displayName": "Figma",
+      "description": "Inspect frames, components and design tokens in a linked Figma file.",
+      "version": "1.0.0",
+      "author": {
+        "name": "PicoBot",
+        "url": "https://github.com/lynxlee2000/picobot-plugins"
+      },
+      "homepage": "https://github.com/lynxlee2000/picobot-plugins/tree/main/plugins/figma",
+      "repository": "https://github.com/lynxlee2000/picobot-plugins",
+      "license": "MIT",
+      "keywords": [
+        "figma",
+        "设计稿",
+        "界面",
+        "组件",
+        "design",
+        "UI",
+        "prototype",
+        "mcp"
+      ],
+      "privacyPolicyUrl": "https://www.figma.com/legal/privacy/",
+      "termsOfServiceUrl": "https://www.figma.com/legal/tos/",
+      "extensions": {
+        "com.sipeed.picoclaw": {
+          "example_prompts": [
+            "Extract typography, colors and spacing from this Figma frame.",
+            "Break this screen into reusable components and states.",
+            "Compare the layout and interactions of these two frames."
+          ],
+          "example_prompts_i18n": {
+            "zh-Hans": [
+              "从这个 Figma 页面提取字号、颜色和间距。",
+              "把这个界面拆成可以复用的组件，标明每种状态。",
+              "对比这两个画板，指出布局和交互上的差异。"
+            ]
+          }
+        }
+      },
+      "transports": [
+        "streamable-http"
+      ],
+      "source": "./plugins/figma",
+      "category": "Design",
+      "icon": "assets/icon.svg"
+    },
+    {
+      "name": "excalidraw",
+      "displayName": "Excalidraw",
+      "description": "Plan editable flowcharts, sequence diagrams and system sketches.",
+      "version": "1.0.0",
+      "author": {
+        "name": "PicoBot",
+        "url": "https://github.com/lynxlee2000/picobot-plugins"
+      },
+      "homepage": "https://github.com/lynxlee2000/picobot-plugins/tree/main/plugins/excalidraw",
+      "repository": "https://github.com/lynxlee2000/picobot-plugins",
+      "license": "MIT",
+      "keywords": [
+        "excalidraw",
+        "白板",
+        "架构图",
+        "流程图",
+        "diagram",
+        "drawing",
+        "mcp"
+      ],
+      "privacyPolicyUrl": "https://plus.excalidraw.com/privacy-policy",
+      "termsOfServiceUrl": "https://plus.excalidraw.com/terms-of-service",
+      "extensions": {
+        "com.sipeed.picoclaw": {
+          "example_prompts": [
+            "Sketch the order lifecycle from checkout to refund.",
+            "Diagram the relationship between a browser, gateway and service.",
+            "Turn these meeting notes into a mind map."
+          ],
+          "example_prompts_i18n": {
+            "zh-Hans": [
+              "把订单从下单到退款的过程画成流程图。",
+              "用一张图解释浏览器、网关和服务之间的关系。",
+              "把这段会议纪要整理成一张思维导图。"
+            ]
+          }
+        }
+      },
+      "transports": [
+        "streamable-http"
+      ],
+      "source": "./plugins/excalidraw",
+      "category": "Design",
+      "icon": "assets/icon.png"
+    },
+    {
+      "name": "huggingface",
+      "displayName": "Hugging Face",
+      "description": "Find model cards, compare datasets and follow machine learning papers.",
+      "version": "1.0.0",
+      "author": {
+        "name": "PicoBot",
+        "url": "https://github.com/lynxlee2000/picobot-plugins"
+      },
+      "homepage": "https://github.com/lynxlee2000/picobot-plugins/tree/main/plugins/huggingface",
+      "repository": "https://github.com/lynxlee2000/picobot-plugins",
+      "license": "MIT",
+      "keywords": [
+        "huggingface",
+        "模型",
+        "数据集",
+        "论文",
+        "model",
+        "dataset",
+        "research",
+        "AI",
+        "mcp"
+      ],
+      "privacyPolicyUrl": "https://huggingface.co/privacy",
+      "termsOfServiceUrl": "https://huggingface.co/terms-of-service",
+      "extensions": {
+        "com.sipeed.picoclaw": {
+          "example_prompts": [
+            "Compare three open embedding models for Chinese retrieval.",
+            "Find multilingual question answering datasets with explicit licenses.",
+            "Find recent papers about accelerating small model inference."
+          ],
+          "example_prompts_i18n": {
+            "zh-Hans": [
+              "对比三个适合中文检索的开源向量模型。",
+              "找几个有明确许可的多语言问答数据集。",
+              "整理最近与小模型推理加速有关的论文。"
+            ]
+          }
+        }
+      },
+      "transports": [
+        "streamable-http"
+      ],
+      "source": "./plugins/huggingface",
+      "category": "Data",
+      "icon": "assets/icon.svg"
+    },
+    {
+      "name": "supabase",
+      "displayName": "Supabase",
+      "description": "Inspect schemas and explore database relationships using Supabase read-only mode.",
+      "version": "1.0.0",
+      "author": {
+        "name": "PicoBot",
+        "url": "https://github.com/lynxlee2000/picobot-plugins"
+      },
+      "homepage": "https://github.com/lynxlee2000/picobot-plugins/tree/main/plugins/supabase",
+      "repository": "https://github.com/lynxlee2000/picobot-plugins",
+      "license": "MIT",
+      "keywords": [
+        "supabase",
+        "数据库",
+        "数据表",
+        "postgres",
+        "sql",
+        "只读",
+        "mcp"
+      ],
+      "privacyPolicyUrl": "https://supabase.com/privacy",
+      "termsOfServiceUrl": "https://supabase.com/terms",
+      "extensions": {
+        "com.sipeed.picoclaw": {
+          "example_prompts": [
+            "Map the tables and foreign keys in this development database.",
+            "Which fields could measure new users per week?",
+            "Draft a monthly order count query from the current schema."
+          ],
+          "example_prompts_i18n": {
+            "zh-Hans": [
+              "整理这个开发库里的表和外键关系。",
+              "哪些字段适合用于统计每周新增用户？",
+              "根据现有表结构，写一条按月汇总订单量的查询。"
+            ]
+          }
+        }
+      },
+      "transports": [
+        "streamable-http"
+      ],
+      "source": "./plugins/supabase",
+      "category": "Data",
+      "icon": "assets/icon.svg"
+    },
+    {
+      "name": "google-drive",
+      "displayName": "Google Drive",
+      "description": "Find files across Drive and read their contents and metadata.",
+      "version": "1.0.1",
+      "author": {
+        "name": "PicoBot",
+        "url": "https://github.com/lynxlee2000/picobot-plugins"
+      },
+      "homepage": "https://github.com/lynxlee2000/picobot-plugins/tree/main/plugins/google-drive",
+      "repository": "https://github.com/lynxlee2000/picobot-plugins",
+      "license": "MIT",
+      "keywords": [
+        "google-drive",
+        "drive",
+        "google",
+        "mcp",
+        "files",
+        "workspace",
+        "google-workspace",
+        "云端硬盘"
+      ],
+      "privacyPolicyUrl": "https://policies.google.com/privacy",
+      "termsOfServiceUrl": "https://policies.google.com/terms",
+      "extensions": {
+        "com.sipeed.picoclaw": {
+          "example_prompts": [
+            "Find the newest project brief and link to it.",
+            "List the last five files I edited.",
+            "Find files shared with me this week and group them by owner."
+          ],
+          "example_prompts_i18n": {
+            "zh-Hans": [
+              "找出最新的项目简介，附上原文件链接。",
+              "列出我最近修改的五个文件。",
+              "把本周共享给我的文件按所有者分组。"
+            ]
+          }
+        }
+      },
+      "transports": [
+        "streamable-http"
+      ],
+      "source": "./plugins/google-drive",
+      "category": "Productivity",
+      "icon": "assets/icon.svg"
+    },
+    {
+      "name": "linear",
+      "displayName": "Linear",
+      "description": "Track issues, blockers and cycle progress through Linear's read-only endpoint.",
+      "version": "1.0.0",
+      "author": {
+        "name": "PicoBot",
+        "url": "https://github.com/lynxlee2000/picobot-plugins"
+      },
+      "homepage": "https://github.com/lynxlee2000/picobot-plugins/tree/main/plugins/linear",
+      "repository": "https://github.com/lynxlee2000/picobot-plugins",
+      "license": "MIT",
+      "keywords": [
+        "linear",
+        "研发",
+        "迭代",
+        "需求",
+        "issue",
+        "sprint",
+        "roadmap",
+        "mcp"
+      ],
+      "privacyPolicyUrl": "https://linear.app/privacy",
+      "termsOfServiceUrl": "https://linear.app/terms",
+      "extensions": {
+        "com.sipeed.picoclaw": {
+          "example_prompts": [
+            "List blocked issues in the current cycle with dependencies and owners.",
+            "Summarize work completed this week by project.",
+            "Find earlier issues that describe the same symptoms."
+          ],
+          "example_prompts_i18n": {
+            "zh-Hans": [
+              "找出本轮迭代被阻塞的任务，列出依赖和负责人。",
+              "按项目汇总本周完成的工作，生成周报。",
+              "帮我查一下这个问题有没有相似的历史工单。"
+            ]
+          }
+        }
+      },
+      "transports": [
+        "streamable-http"
+      ],
+      "source": "./plugins/linear",
+      "category": "Developer Tools",
+      "icon": "assets/icon.svg"
+    },
+    {
+      "name": "todoist",
+      "displayName": "Todoist",
+      "description": "Plan your day, break projects into tasks and review overdue work.",
+      "version": "1.0.0",
+      "author": {
+        "name": "PicoBot",
+        "url": "https://github.com/lynxlee2000/picobot-plugins"
+      },
+      "homepage": "https://github.com/lynxlee2000/picobot-plugins/tree/main/plugins/todoist",
+      "repository": "https://github.com/lynxlee2000/picobot-plugins",
+      "license": "MIT",
+      "keywords": [
+        "todoist",
+        "任务",
+        "待办",
+        "清单",
+        "todo",
+        "planning",
+        "mcp"
+      ],
+      "privacyPolicyUrl": "https://www.todoist.com/privacy",
+      "termsOfServiceUrl": "https://www.todoist.com/terms",
+      "extensions": {
+        "com.sipeed.picoclaw": {
+          "example_prompts": [
+            "Order today's tasks by priority and estimated effort.",
+            "Suggest which tasks overdue by a week could be rescheduled.",
+            "Draft a set of assignable subtasks for this release."
+          ],
+          "example_prompts_i18n": {
+            "zh-Hans": [
+              "把今天到期的任务按优先级和预计耗时排个顺序。",
+              "找出逾期一周以上的任务，建议哪些可以推迟。",
+              "把这次发布拆成几个可以分派的子任务，先给我看草稿。"
+            ]
+          }
+        }
+      },
+      "transports": [
+        "streamable-http"
+      ],
+      "source": "./plugins/todoist",
+      "category": "Productivity",
+      "icon": "assets/icon.png"
+    },
+    {
+      "name": "trello",
+      "displayName": "Trello",
+      "description": "Review boards, find stalled cards and prepare a standup from current work.",
+      "version": "1.0.0",
+      "author": {
+        "name": "PicoBot",
+        "url": "https://github.com/lynxlee2000/picobot-plugins"
+      },
+      "homepage": "https://github.com/lynxlee2000/picobot-plugins/tree/main/plugins/trello",
+      "repository": "https://github.com/lynxlee2000/picobot-plugins",
+      "license": "MIT",
+      "keywords": [
+        "trello",
+        "看板",
+        "卡片",
+        "kanban",
+        "board",
+        "tasks",
+        "mcp"
+      ],
+      "privacyPolicyUrl": "https://www.atlassian.com/legal/privacy-policy",
+      "termsOfServiceUrl": "https://www.atlassian.com/legal/atlassian-customer-agreement",
+      "extensions": {
+        "com.sipeed.picoclaw": {
+          "example_prompts": [
+            "Which cards on this board have had no activity for a week?",
+            "List the unfinished cards due this week.",
+            "Turn board progress by list into a short standup update."
+          ],
+          "example_prompts_i18n": {
+            "zh-Hans": [
+              "看一下这个看板，哪些卡片已经一周没动了？",
+              "列出本周到期但还没完成的卡片。",
+              "按列表汇总看板进度，整理成一段站会简报。"
+            ]
+          }
+        }
+      },
+      "transports": [
+        "streamable-http"
+      ],
+      "source": "./plugins/trello",
+      "category": "Productivity",
+      "icon": "assets/icon.png"
+    },
+    {
+      "name": "lark",
+      "displayName": "Lark",
+      "description": "Search Lark Suite docs and messages for decisions, handoffs and open questions.",
+      "version": "1.0.0",
+      "author": {
+        "name": "PicoBot",
+        "url": "https://github.com/lynxlee2000/picobot-plugins"
+      },
+      "homepage": "https://github.com/lynxlee2000/picobot-plugins/tree/main/plugins/lark",
+      "repository": "https://github.com/lynxlee2000/picobot-plugins",
+      "license": "MIT",
+      "keywords": [
+        "lark",
+        "文档",
+        "消息",
+        "国际版",
+        "suite",
+        "mcp"
+      ],
+      "privacyPolicyUrl": "https://www.larksuite.com/privacy",
+      "termsOfServiceUrl": "https://www.larksuite.com/terms",
+      "extensions": {
+        "com.sipeed.picoclaw": {
+          "example_prompts": [
+            "Which questions from this week's handoffs are still unanswered?",
+            "Write a bilingual summary of the latest product decision document.",
+            "Check the project chat for changes to the release date."
+          ],
+          "example_prompts_i18n": {
+            "zh-Hans": [
+              "找出本周跨时区交接中还没回应的问题。",
+              "把最新的产品决策文档整理成中英文摘要。",
+              "查一下项目群最近提到的上线日期有没有变化。"
+            ]
+          }
+        }
+      },
+      "transports": [
+        "streamable-http"
+      ],
+      "source": "./plugins/lark",
+      "category": "Productivity",
+      "icon": "assets/icon.png"
+    },
+    {
       "name": "google-calendar",
       "displayName": "Google Calendar",
       "description": "Review meetings, spot conflicts and find time between events.",
@@ -141,53 +793,6 @@
         "streamable-http"
       ],
       "source": "./plugins/google-docs",
-      "category": "Productivity",
-      "icon": "assets/icon.svg"
-    },
-    {
-      "name": "google-drive",
-      "displayName": "Google Drive",
-      "description": "Find files across Drive and read their contents and metadata.",
-      "version": "1.0.1",
-      "author": {
-        "name": "PicoBot",
-        "url": "https://github.com/lynxlee2000/picobot-plugins"
-      },
-      "homepage": "https://github.com/lynxlee2000/picobot-plugins/tree/main/plugins/google-drive",
-      "repository": "https://github.com/lynxlee2000/picobot-plugins",
-      "license": "MIT",
-      "keywords": [
-        "google-drive",
-        "drive",
-        "google",
-        "mcp",
-        "files",
-        "workspace",
-        "google-workspace",
-        "云端硬盘"
-      ],
-      "privacyPolicyUrl": "https://policies.google.com/privacy",
-      "termsOfServiceUrl": "https://policies.google.com/terms",
-      "extensions": {
-        "com.sipeed.picoclaw": {
-          "example_prompts": [
-            "Find the newest project brief and link to it.",
-            "List the last five files I edited.",
-            "Find files shared with me this week and group them by owner."
-          ],
-          "example_prompts_i18n": {
-            "zh-Hans": [
-              "找出最新的项目简介，附上原文件链接。",
-              "列出我最近修改的五个文件。",
-              "把本周共享给我的文件按所有者分组。"
-            ]
-          }
-        }
-      },
-      "transports": [
-        "streamable-http"
-      ],
-      "source": "./plugins/google-drive",
       "category": "Productivity",
       "icon": "assets/icon.svg"
     },
@@ -283,6 +888,239 @@
       ],
       "source": "./plugins/google-slides",
       "category": "Productivity",
+      "icon": "assets/icon.svg"
+    },
+    {
+      "name": "posthog-mcp",
+      "displayName": "PostHog",
+      "description": "Analyze conversion, retention and usage trends in a PostHog project.",
+      "version": "1.0.0",
+      "author": {
+        "name": "PicoBot",
+        "url": "https://github.com/lynxlee2000/picobot-plugins"
+      },
+      "homepage": "https://github.com/lynxlee2000/picobot-plugins/tree/main/plugins/posthog-mcp",
+      "repository": "https://github.com/lynxlee2000/picobot-plugins",
+      "license": "MIT",
+      "keywords": [
+        "posthog",
+        "埋点",
+        "漏斗",
+        "留存",
+        "产品分析",
+        "analytics",
+        "events",
+        "mcp"
+      ],
+      "privacyPolicyUrl": "https://posthog.com/privacy",
+      "termsOfServiceUrl": "https://posthog.com/terms",
+      "extensions": {
+        "com.sipeed.picoclaw": {
+          "example_prompts": [
+            "Compare signup-to-activation conversion across the last two weeks.",
+            "Which step loses the most people during onboarding?",
+            "Show the five features with the biggest usage changes this week."
+          ],
+          "example_prompts_i18n": {
+            "zh-Hans": [
+              "对比最近两周从注册到激活的转化率。",
+              "找出新用户引导流程中流失最多的一步。",
+              "列出这周使用量变化最大的五个功能。"
+            ]
+          }
+        }
+      },
+      "transports": [
+        "streamable-http"
+      ],
+      "source": "./plugins/posthog-mcp",
+      "category": "Data",
+      "icon": "assets/icon.png"
+    },
+    {
+      "name": "vercel",
+      "displayName": "Vercel",
+      "description": "Inspect deployments, build logs and preview environments for Vercel projects.",
+      "version": "1.0.0",
+      "author": {
+        "name": "PicoBot",
+        "url": "https://github.com/lynxlee2000/picobot-plugins"
+      },
+      "homepage": "https://github.com/lynxlee2000/picobot-plugins/tree/main/plugins/vercel",
+      "repository": "https://github.com/lynxlee2000/picobot-plugins",
+      "license": "MIT",
+      "keywords": [
+        "vercel",
+        "部署",
+        "日志",
+        "构建",
+        "deploy",
+        "hosting",
+        "preview",
+        "mcp"
+      ],
+      "privacyPolicyUrl": "https://vercel.com/legal/privacy-policy",
+      "termsOfServiceUrl": "https://vercel.com/legal/terms",
+      "extensions": {
+        "com.sipeed.picoclaw": {
+          "example_prompts": [
+            "Find the first actionable error in the latest failed deployment.",
+            "Compare the commits behind the latest preview and production deployments.",
+            "List recent preview URLs and their source branches."
+          ],
+          "example_prompts_i18n": {
+            "zh-Hans": [
+              "帮我定位最近一次部署失败的第一条关键错误。",
+              "比较预览和生产环境最近一次部署的提交。",
+              "列出最近部署的预览链接和对应分支。"
+            ]
+          }
+        }
+      },
+      "transports": [
+        "streamable-http"
+      ],
+      "source": "./plugins/vercel",
+      "category": "Developer Tools",
+      "icon": "assets/icon.svg"
+    },
+    {
+      "name": "microsoft-learn",
+      "displayName": "Microsoft Learn",
+      "description": "Find Microsoft product documentation, setup steps and official code samples.",
+      "version": "1.0.0",
+      "author": {
+        "name": "PicoBot",
+        "url": "https://github.com/lynxlee2000/picobot-plugins"
+      },
+      "homepage": "https://github.com/lynxlee2000/picobot-plugins/tree/main/plugins/microsoft-learn",
+      "repository": "https://github.com/lynxlee2000/picobot-plugins",
+      "license": "MIT",
+      "keywords": [
+        "microsoft",
+        "微软",
+        "Azure",
+        "dotnet",
+        ".NET",
+        "文档",
+        "docs",
+        "mcp"
+      ],
+      "privacyPolicyUrl": "https://privacy.microsoft.com/en-us/privacystatement",
+      "termsOfServiceUrl": "https://www.microsoft.com/en-us/servicesagreement",
+      "extensions": {
+        "com.sipeed.picoclaw": {
+          "example_prompts": [
+            "Find a minimal ASP.NET Core dependency injection example.",
+            "Walk me through debugging Azure Functions locally.",
+            "Explain cancellation in .NET with official references."
+          ],
+          "example_prompts_i18n": {
+            "zh-Hans": [
+              "找一个 ASP.NET Core 使用依赖注入的最小示例。",
+              "整理 Azure Functions 的本地调试步骤。",
+              "对照官方文档解释 .NET 的异步取消机制。"
+            ]
+          }
+        }
+      },
+      "transports": [
+        "streamable-http"
+      ],
+      "source": "./plugins/microsoft-learn",
+      "category": "Developer Tools",
+      "icon": "assets/icon.svg"
+    },
+    {
+      "name": "aws-knowledge",
+      "displayName": "AWS Knowledge",
+      "description": "Search AWS documentation and check which services are available in each region.",
+      "version": "1.0.0",
+      "author": {
+        "name": "PicoBot",
+        "url": "https://github.com/lynxlee2000/picobot-plugins"
+      },
+      "homepage": "https://github.com/lynxlee2000/picobot-plugins/tree/main/plugins/aws-knowledge",
+      "repository": "https://github.com/lynxlee2000/picobot-plugins",
+      "license": "MIT",
+      "keywords": [
+        "aws",
+        "云服务",
+        "文档",
+        "区域",
+        "amazon",
+        "cloud",
+        "mcp"
+      ],
+      "privacyPolicyUrl": "https://aws.amazon.com/privacy/",
+      "termsOfServiceUrl": "https://aws.amazon.com/terms/",
+      "extensions": {
+        "com.sipeed.picoclaw": {
+          "example_prompts": [
+            "Compare when to use SQS and EventBridge.",
+            "Check which Asia Pacific regions offer this AWS service.",
+            "Find AWS guidance on reducing Lambda cold starts."
+          ],
+          "example_prompts_i18n": {
+            "zh-Hans": [
+              "对比 SQS 和 EventBridge 适合的业务场景。",
+              "确认这个 AWS 服务在哪些亚太区域可用。",
+              "找出 Lambda 冷启动优化的官方建议。"
+            ]
+          }
+        }
+      },
+      "transports": [
+        "streamable-http"
+      ],
+      "source": "./plugins/aws-knowledge",
+      "category": "Developer Tools",
+      "icon": "assets/icon.svg"
+    },
+    {
+      "name": "cloudflare-docs",
+      "displayName": "Cloudflare Docs",
+      "description": "Find Workers examples, storage limits and Pages migration guidance.",
+      "version": "1.0.0",
+      "author": {
+        "name": "PicoBot",
+        "url": "https://github.com/lynxlee2000/picobot-plugins"
+      },
+      "homepage": "https://github.com/lynxlee2000/picobot-plugins/tree/main/plugins/cloudflare-docs",
+      "repository": "https://github.com/lynxlee2000/picobot-plugins",
+      "license": "MIT",
+      "keywords": [
+        "cloudflare",
+        "workers",
+        "pages",
+        "R2",
+        "文档",
+        "边缘计算",
+        "mcp"
+      ],
+      "privacyPolicyUrl": "https://www.cloudflare.com/privacypolicy/",
+      "termsOfServiceUrl": "https://www.cloudflare.com/terms/",
+      "extensions": {
+        "com.sipeed.picoclaw": {
+          "example_prompts": [
+            "Compare Workers KV, D1 and R2 for my workload.",
+            "Outline the migration from Pages to Workers.",
+            "Find current Workers request size limits by plan."
+          ],
+          "example_prompts_i18n": {
+            "zh-Hans": [
+              "对比 Workers KV、D1 和 R2 的使用场景。",
+              "帮我整理从 Pages 迁到 Workers 的步骤。",
+              "查一下 Workers 当前的请求大小限制，按套餐区分。"
+            ]
+          }
+        }
+      },
+      "transports": [
+        "streamable-http"
+      ],
+      "source": "./plugins/cloudflare-docs",
+      "category": "Developer Tools",
       "icon": "assets/icon.svg"
     }
   ]

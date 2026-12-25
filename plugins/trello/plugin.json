@@ -1,0 +1,41 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "trello",
+  "displayName": "Trello",
+  "description": "Review boards, find stalled cards and prepare a standup from current work.",
+  "version": "1.0.0",
+  "author": {
+    "name": "PicoBot",
+    "url": "https://github.com/lynxlee2000/picobot-plugins"
+  },
+  "homepage": "https://github.com/lynxlee2000/picobot-plugins/tree/main/plugins/trello",
+  "repository": "https://github.com/lynxlee2000/picobot-plugins",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://www.atlassian.com/legal/privacy-policy",
+  "termsOfServiceUrl": "https://www.atlassian.com/legal/atlassian-customer-agreement",
+  "keywords": [
+    "trello",
+    "看板",
+    "卡片",
+    "kanban",
+    "board",
+    "tasks",
+    "mcp"
+  ],
+  "extensions": {
+    "com.sipeed.picoclaw": {
+      "example_prompts": [
+        "Which cards on this board have had no activity for a week?",
+        "List the unfinished cards due this week.",
+        "Turn board progress by list into a short standup update."
+      ],
+      "example_prompts_i18n": {
+        "zh-Hans": [
+          "看一下这个看板，哪些卡片已经一周没动了？",
+          "列出本周到期但还没完成的卡片。",
+          "按列表汇总看板进度，整理成一段站会简报。"
+        ]
+      }
+    }
+  }
+}

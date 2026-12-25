@@ -1,0 +1,42 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "linear",
+  "displayName": "Linear",
+  "description": "Track issues, blockers and cycle progress through Linear's read-only endpoint.",
+  "version": "1.0.0",
+  "author": {
+    "name": "PicoBot",
+    "url": "https://github.com/lynxlee2000/picobot-plugins"
+  },
+  "homepage": "https://github.com/lynxlee2000/picobot-plugins/tree/main/plugins/linear",
+  "repository": "https://github.com/lynxlee2000/picobot-plugins",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://linear.app/privacy",
+  "termsOfServiceUrl": "https://linear.app/terms",
+  "keywords": [
+    "linear",
+    "研发",
+    "迭代",
+    "需求",
+    "issue",
+    "sprint",
+    "roadmap",
+    "mcp"
+  ],
+  "extensions": {
+    "com.sipeed.picoclaw": {
+      "example_prompts": [
+        "List blocked issues in the current cycle with dependencies and owners.",
+        "Summarize work completed this week by project.",
+        "Find earlier issues that describe the same symptoms."
+      ],
+      "example_prompts_i18n": {
+        "zh-Hans": [
+          "找出本轮迭代被阻塞的任务，列出依赖和负责人。",
+          "按项目汇总本周完成的工作，生成周报。",
+          "帮我查一下这个问题有没有相似的历史工单。"
+        ]
+      }
+    }
+  }
+}

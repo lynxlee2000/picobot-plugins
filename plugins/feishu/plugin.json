@@ -1,0 +1,40 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "feishu",
+  "displayName": "飞书",
+  "description": "Find Feishu documents and conversations, then trace decisions back to their sources.",
+  "version": "1.0.0",
+  "author": {
+    "name": "PicoBot",
+    "url": "https://github.com/lynxlee2000/picobot-plugins"
+  },
+  "homepage": "https://github.com/lynxlee2000/picobot-plugins/tree/main/plugins/feishu",
+  "repository": "https://github.com/lynxlee2000/picobot-plugins",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://www.feishu.cn/privacy",
+  "termsOfServiceUrl": "https://www.feishu.cn/terms",
+  "keywords": [
+    "feishu",
+    "文档",
+    "群聊",
+    "协作",
+    "飞书",
+    "mcp"
+  ],
+  "extensions": {
+    "com.sipeed.picoclaw": {
+      "example_prompts": [
+        "What did the project group decide this week? Link each decision to its message.",
+        "Turn the latest weekly notes into tasks with owners and due dates.",
+        "Find the latest expense policy and list the required receipts."
+      ],
+      "example_prompts_i18n": {
+        "zh-Hans": [
+          "找出这周项目群里已经敲定的决定，附上原消息链接。",
+          "把最近的周会纪要整理成待办，标明负责人和截止时间。",
+          "查找最新的报销制度，列出需要提交的材料。"
+        ]
+      }
+    }
+  }
+}

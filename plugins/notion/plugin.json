@@ -1,0 +1,41 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "notion",
+  "displayName": "Notion",
+  "description": "Search your workspace, compare pages and turn meeting notes into project plans.",
+  "version": "1.0.0",
+  "author": {
+    "name": "PicoBot",
+    "url": "https://github.com/lynxlee2000/picobot-plugins"
+  },
+  "homepage": "https://github.com/lynxlee2000/picobot-plugins/tree/main/plugins/notion",
+  "repository": "https://github.com/lynxlee2000/picobot-plugins",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://www.notion.com/trust/privacy-policy",
+  "termsOfServiceUrl": "https://www.notion.com/terms",
+  "keywords": [
+    "notion",
+    "笔记",
+    "知识库",
+    "wiki",
+    "database",
+    "notes",
+    "mcp"
+  ],
+  "extensions": {
+    "com.sipeed.picoclaw": {
+      "example_prompts": [
+        "Group the product documents updated this week by project.",
+        "Separate decisions from action items in these meeting notes.",
+        "Compare these two specs and flag conflicting acceptance criteria."
+      ],
+      "example_prompts_i18n": {
+        "zh-Hans": [
+          "找出本周更新过的产品文档，按项目整理。",
+          "把这份会议记录里的决定和待办分开列出。",
+          "对照这两份需求文档，标出冲突的验收标准。"
+        ]
+      }
+    }
+  }
+}

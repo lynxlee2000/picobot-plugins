@@ -1,0 +1,42 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "deepwiki",
+  "displayName": "DeepWiki",
+  "description": "Explore the structure and implementation of public GitHub repositories.",
+  "version": "1.0.0",
+  "author": {
+    "name": "PicoBot",
+    "url": "https://github.com/lynxlee2000/picobot-plugins"
+  },
+  "homepage": "https://github.com/lynxlee2000/picobot-plugins/tree/main/plugins/deepwiki",
+  "repository": "https://github.com/lynxlee2000/picobot-plugins",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://cognition.com/legal/privacy-policy",
+  "termsOfServiceUrl": "https://cognition.com/legal/website-terms-of-use",
+  "keywords": [
+    "deepwiki",
+    "开源",
+    "代码库",
+    "架构",
+    "源码",
+    "repository",
+    "cognition",
+    "mcp"
+  ],
+  "extensions": {
+    "com.sipeed.picoclaw": {
+      "example_prompts": [
+        "Trace how golang/go handles an incoming HTTP request.",
+        "Map the persistence modules in redis/redis.",
+        "Suggest a reading order for someone new to vuejs/core."
+      ],
+      "example_prompts_i18n": {
+        "zh-Hans": [
+          "帮我梳理 golang/go 中 HTTP 请求的处理流程。",
+          "介绍一下 redis/redis 里持久化有关的核心模块。",
+          "刚接触 vuejs/core，建议按什么顺序读源码？"
+        ]
+      }
+    }
+  }
+}

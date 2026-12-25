@@ -1,0 +1,41 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "cloudflare-docs",
+  "displayName": "Cloudflare Docs",
+  "description": "Find Workers examples, storage limits and Pages migration guidance.",
+  "version": "1.0.0",
+  "author": {
+    "name": "PicoBot",
+    "url": "https://github.com/lynxlee2000/picobot-plugins"
+  },
+  "homepage": "https://github.com/lynxlee2000/picobot-plugins/tree/main/plugins/cloudflare-docs",
+  "repository": "https://github.com/lynxlee2000/picobot-plugins",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://www.cloudflare.com/privacypolicy/",
+  "termsOfServiceUrl": "https://www.cloudflare.com/terms/",
+  "keywords": [
+    "cloudflare",
+    "workers",
+    "pages",
+    "R2",
+    "文档",
+    "边缘计算",
+    "mcp"
+  ],
+  "extensions": {
+    "com.sipeed.picoclaw": {
+      "example_prompts": [
+        "Compare Workers KV, D1 and R2 for my workload.",
+        "Outline the migration from Pages to Workers.",
+        "Find current Workers request size limits by plan."
+      ],
+      "example_prompts_i18n": {
+        "zh-Hans": [
+          "对比 Workers KV、D1 和 R2 的使用场景。",
+          "帮我整理从 Pages 迁到 Workers 的步骤。",
+          "查一下 Workers 当前的请求大小限制，按套餐区分。"
+        ]
+      }
+    }
+  }
+}

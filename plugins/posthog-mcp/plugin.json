@@ -1,0 +1,42 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "posthog-mcp",
+  "displayName": "PostHog",
+  "description": "Analyze conversion, retention and usage trends in a PostHog project.",
+  "version": "1.0.0",
+  "author": {
+    "name": "PicoBot",
+    "url": "https://github.com/lynxlee2000/picobot-plugins"
+  },
+  "homepage": "https://github.com/lynxlee2000/picobot-plugins/tree/main/plugins/posthog-mcp",
+  "repository": "https://github.com/lynxlee2000/picobot-plugins",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://posthog.com/privacy",
+  "termsOfServiceUrl": "https://posthog.com/terms",
+  "keywords": [
+    "posthog",
+    "埋点",
+    "漏斗",
+    "留存",
+    "产品分析",
+    "analytics",
+    "events",
+    "mcp"
+  ],
+  "extensions": {
+    "com.sipeed.picoclaw": {
+      "example_prompts": [
+        "Compare signup-to-activation conversion across the last two weeks.",
+        "Which step loses the most people during onboarding?",
+        "Show the five features with the biggest usage changes this week."
+      ],
+      "example_prompts_i18n": {
+        "zh-Hans": [
+          "对比最近两周从注册到激活的转化率。",
+          "找出新用户引导流程中流失最多的一步。",
+          "列出这周使用量变化最大的五个功能。"
+        ]
+      }
+    }
+  }
+}

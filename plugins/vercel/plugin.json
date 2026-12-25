@@ -1,0 +1,42 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "vercel",
+  "displayName": "Vercel",
+  "description": "Inspect deployments, build logs and preview environments for Vercel projects.",
+  "version": "1.0.0",
+  "author": {
+    "name": "PicoBot",
+    "url": "https://github.com/lynxlee2000/picobot-plugins"
+  },
+  "homepage": "https://github.com/lynxlee2000/picobot-plugins/tree/main/plugins/vercel",
+  "repository": "https://github.com/lynxlee2000/picobot-plugins",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://vercel.com/legal/privacy-policy",
+  "termsOfServiceUrl": "https://vercel.com/legal/terms",
+  "keywords": [
+    "vercel",
+    "部署",
+    "日志",
+    "构建",
+    "deploy",
+    "hosting",
+    "preview",
+    "mcp"
+  ],
+  "extensions": {
+    "com.sipeed.picoclaw": {
+      "example_prompts": [
+        "Find the first actionable error in the latest failed deployment.",
+        "Compare the commits behind the latest preview and production deployments.",
+        "List recent preview URLs and their source branches."
+      ],
+      "example_prompts_i18n": {
+        "zh-Hans": [
+          "帮我定位最近一次部署失败的第一条关键错误。",
+          "比较预览和生产环境最近一次部署的提交。",
+          "列出最近部署的预览链接和对应分支。"
+        ]
+      }
+    }
+  }
+}
