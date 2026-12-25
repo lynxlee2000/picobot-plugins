@@ -1,40 +1,15 @@
 # Google Calendar
 
-Cursor plugin that connects agents to [Google Calendar](https://calendar.google.com) through Google's remote [Model Context Protocol](https://modelcontextprotocol.io/) server.
+Review meetings, spot conflicts and find time between events.
 
-List calendars, search and inspect events, suggest times, and create, update, or respond to meetings.
+Install **Google Calendar** from PicoBot, then choose **Sign in** and select a Google account.
+The plugin connects to [Google Workspace MCP](https://developers.google.com/workspace/guides/configure-mcp-servers) at `https://calendarmcp.googleapis.com/mcp/v1`.
+The default permissions are `https://www.googleapis.com/auth/calendar.readonly`. Your Google Cloud project must enable the product and its MCP API.
+The privacy and terms links in the manifest describe Google’s service. Your chosen Gateway and model provider also process tool results.
 
-## Install
+## Try it
 
-1. Open **Cursor Settings → Plugins**.
-2. Search for **Google Calendar**.
-3. Click **Install**, then complete the Google sign-in prompt.
+- Where do my meetings overlap tomorrow?
+- 查一下这周有哪些时间适合开一小时的会。
 
-Or run `/add-plugin google-calendar` in chat.
-
-## MCP
-
-```json
-{
-  "mcpServers": {
-    "google-calendar": {
-      "type": "http",
-      "url": "https://calendarmcp.googleapis.com/mcp/v1"
-    }
-  }
-}
-```
-
-Auth is OAuth 2.0 against Google. Cursor prompts for Google sign-in when the plugin connects.
-
-## Docs
-
-- Google MCP setup: https://developers.google.com/workspace/calendar/api/guides/configure-mcp-server
-- Workspace MCP overview: https://developers.google.com/workspace/guides/configure-mcp-servers
-
-Logo is the official Google Calendar product icon, placed on a white tile with padding so it reads well in the Cursor UI:
-https://www.gstatic.com/images/branding/productlogos/calendar_2026/v1/192px.svg
-
-## License
-
-MIT
+Derived from [Cursor’s Google Calendar plugin](https://github.com/cursor/plugins/tree/3f7f415a493a0d5d42c8a178469f0146e8e7f6a1/third_party/google-calendar) v1.0.0. See [LICENSE](LICENSE).

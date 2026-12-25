@@ -1,0 +1,33 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "gmail",
+  "displayName": "Gmail",
+  "version": "1.0.0",
+  "description": "Search and summarize mail, then send messages you approve.",
+  "author": {
+    "name": "PicoBot",
+    "url": "https://github.com/lynxlee2000/picobot-plugins"
+  },
+  "homepage": "https://github.com/lynxlee2000/picobot-plugins/tree/main/plugins/gmail",
+  "repository": "https://github.com/lynxlee2000/picobot-plugins",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://policies.google.com/privacy",
+  "termsOfServiceUrl": "https://policies.google.com/terms",
+  "keywords": [
+    "gmail",
+    "email",
+    "google",
+    "mcp",
+    "workspace",
+    "google-workspace",
+    "邮件"
+  ],
+  "extensions": {
+    "com.sipeed.picoclaw": {
+      "example_prompts": [
+        "Summarize unread mail from this week and flag deadlines.",
+        "帮我整理今天收到的邮件，列出需要我回复的事项。"
+      ]
+    }
+  }
+}

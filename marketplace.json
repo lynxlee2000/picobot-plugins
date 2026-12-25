@@ -1,0 +1,181 @@
+{
+  "name": "picobot-plugins",
+  "owner": {
+    "name": "PicoBot"
+  },
+  "plugins": [
+    {
+      "name": "gmail",
+      "displayName": "Gmail",
+      "description": "Search and summarize mail, then send messages you approve.",
+      "version": "1.0.0",
+      "author": {
+        "name": "PicoBot",
+        "url": "https://github.com/lynxlee2000/picobot-plugins"
+      },
+      "homepage": "https://github.com/lynxlee2000/picobot-plugins/tree/main/plugins/gmail",
+      "repository": "https://github.com/lynxlee2000/picobot-plugins",
+      "license": "MIT",
+      "keywords": [
+        "gmail",
+        "email",
+        "google",
+        "mcp",
+        "workspace",
+        "google-workspace",
+        "邮件"
+      ],
+      "transports": [
+        "streamable-http"
+      ],
+      "source": "./plugins/gmail",
+      "category": "Productivity",
+      "icon": "assets/icon.svg"
+    },
+    {
+      "name": "google-calendar",
+      "displayName": "Google Calendar",
+      "description": "Review meetings, spot conflicts and find time between events.",
+      "version": "1.0.0",
+      "author": {
+        "name": "PicoBot",
+        "url": "https://github.com/lynxlee2000/picobot-plugins"
+      },
+      "homepage": "https://github.com/lynxlee2000/picobot-plugins/tree/main/plugins/google-calendar",
+      "repository": "https://github.com/lynxlee2000/picobot-plugins",
+      "license": "MIT",
+      "keywords": [
+        "google-calendar",
+        "calendar",
+        "google",
+        "mcp",
+        "events",
+        "workspace",
+        "google-workspace",
+        "日历"
+      ],
+      "transports": [
+        "streamable-http"
+      ],
+      "source": "./plugins/google-calendar",
+      "category": "Productivity",
+      "icon": "assets/icon.svg"
+    },
+    {
+      "name": "google-docs",
+      "displayName": "Google Docs",
+      "description": "Read documents and extract decisions, questions and next steps.",
+      "version": "1.0.0",
+      "author": {
+        "name": "PicoBot",
+        "url": "https://github.com/lynxlee2000/picobot-plugins"
+      },
+      "homepage": "https://github.com/lynxlee2000/picobot-plugins/tree/main/plugins/google-docs",
+      "repository": "https://github.com/lynxlee2000/picobot-plugins",
+      "license": "MIT",
+      "keywords": [
+        "google-docs",
+        "docs",
+        "google",
+        "mcp",
+        "documents",
+        "workspace",
+        "google-workspace",
+        "文档"
+      ],
+      "transports": [
+        "streamable-http"
+      ],
+      "source": "./plugins/google-docs",
+      "category": "Productivity",
+      "icon": "assets/icon.svg"
+    },
+    {
+      "name": "google-drive",
+      "displayName": "Google Drive",
+      "description": "Find files across Drive and read their contents and metadata.",
+      "version": "1.0.0",
+      "author": {
+        "name": "PicoBot",
+        "url": "https://github.com/lynxlee2000/picobot-plugins"
+      },
+      "homepage": "https://github.com/lynxlee2000/picobot-plugins/tree/main/plugins/google-drive",
+      "repository": "https://github.com/lynxlee2000/picobot-plugins",
+      "license": "MIT",
+      "keywords": [
+        "google-drive",
+        "drive",
+        "google",
+        "mcp",
+        "files",
+        "workspace",
+        "google-workspace",
+        "云端硬盘"
+      ],
+      "transports": [
+        "streamable-http"
+      ],
+      "source": "./plugins/google-drive",
+      "category": "Productivity",
+      "icon": "assets/icon.svg"
+    },
+    {
+      "name": "google-sheets",
+      "displayName": "Google Sheets",
+      "description": "Read spreadsheet ranges and compare values across tabs.",
+      "version": "1.0.0",
+      "author": {
+        "name": "PicoBot",
+        "url": "https://github.com/lynxlee2000/picobot-plugins"
+      },
+      "homepage": "https://github.com/lynxlee2000/picobot-plugins/tree/main/plugins/google-sheets",
+      "repository": "https://github.com/lynxlee2000/picobot-plugins",
+      "license": "MIT",
+      "keywords": [
+        "google-sheets",
+        "sheets",
+        "google",
+        "mcp",
+        "spreadsheets",
+        "workspace",
+        "google-workspace",
+        "电子表格"
+      ],
+      "transports": [
+        "streamable-http"
+      ],
+      "source": "./plugins/google-sheets",
+      "category": "Productivity",
+      "icon": "assets/icon.svg"
+    },
+    {
+      "name": "google-slides",
+      "displayName": "Google Slides",
+      "description": "Review presentations and turn slides into concise speaker notes.",
+      "version": "1.0.0",
+      "author": {
+        "name": "PicoBot",
+        "url": "https://github.com/lynxlee2000/picobot-plugins"
+      },
+      "homepage": "https://github.com/lynxlee2000/picobot-plugins/tree/main/plugins/google-slides",
+      "repository": "https://github.com/lynxlee2000/picobot-plugins",
+      "license": "MIT",
+      "keywords": [
+        "google-slides",
+        "slides",
+        "google",
+        "mcp",
+        "presentations",
+        "workspace",
+        "google-workspace",
+        "幻灯片"
+      ],
+      "transports": [
+        "streamable-http"
+      ],
+      "source": "./plugins/google-slides",
+      "category": "Productivity",
+      "icon": "assets/icon.svg"
+    }
+  ]
+}

@@ -1,40 +1,15 @@
 # Gmail
 
-Cursor plugin that connects agents to [Gmail](https://mail.google.com) through Google's remote [Model Context Protocol](https://modelcontextprotocol.io/) server.
+Search and summarize mail, then send messages you approve.
 
-Search threads, read messages, manage labels and drafts, and compose mail in the signed-in Gmail account.
+Install **Gmail** from PicoBot, then choose **Sign in** and select a Google account.
+The plugin connects to [Google Workspace MCP](https://developers.google.com/workspace/guides/configure-mcp-servers) at `https://gmailmcp.googleapis.com/mcp/v1`.
+The default permissions are `https://www.googleapis.com/auth/gmail.readonly`, `https://www.googleapis.com/auth/gmail.send`. Your Google Cloud project must enable the product and its MCP API.
+The privacy and terms links in the manifest describe Google’s service. Your chosen Gateway and model provider also process tool results.
 
-## Install
+## Try it
 
-1. Open **Cursor Settings → Plugins**.
-2. Search for **Gmail**.
-3. Click **Install**, then complete the Google sign-in prompt.
+- Summarize unread mail from this week and flag deadlines.
+- 帮我整理今天收到的邮件，列出需要我回复的事项。
 
-Or run `/add-plugin gmail` in chat.
-
-## MCP
-
-```json
-{
-  "mcpServers": {
-    "gmail": {
-      "type": "http",
-      "url": "https://gmailmcp.googleapis.com/mcp/v1"
-    }
-  }
-}
-```
-
-Auth is OAuth 2.0 against Google. Cursor prompts for Google sign-in when the plugin connects.
-
-## Docs
-
-- Google MCP setup: https://developers.google.com/workspace/gmail/api/guides/configure-mcp-server
-- Workspace MCP overview: https://developers.google.com/workspace/guides/configure-mcp-servers
-
-Logo is the official Gmail product icon, placed on a white tile with padding so it reads well in the Cursor UI:
-https://www.gstatic.com/images/branding/productlogos/gmail_2026/v1/192px.svg
-
-## License
-
-MIT
+Derived from [Cursor’s Gmail plugin](https://github.com/cursor/plugins/tree/3f7f415a493a0d5d42c8a178469f0146e8e7f6a1/third_party/gmail) v1.0.0. See [LICENSE](LICENSE).

@@ -1,0 +1,34 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "google-calendar",
+  "displayName": "Google Calendar",
+  "version": "1.0.0",
+  "description": "Review meetings, spot conflicts and find time between events.",
+  "author": {
+    "name": "PicoBot",
+    "url": "https://github.com/lynxlee2000/picobot-plugins"
+  },
+  "homepage": "https://github.com/lynxlee2000/picobot-plugins/tree/main/plugins/google-calendar",
+  "repository": "https://github.com/lynxlee2000/picobot-plugins",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://policies.google.com/privacy",
+  "termsOfServiceUrl": "https://policies.google.com/terms",
+  "keywords": [
+    "google-calendar",
+    "calendar",
+    "google",
+    "mcp",
+    "events",
+    "workspace",
+    "google-workspace",
+    "日历"
+  ],
+  "extensions": {
+    "com.sipeed.picoclaw": {
+      "example_prompts": [
+        "Where do my meetings overlap tomorrow?",
+        "查一下这周有哪些时间适合开一小时的会。"
+      ]
+    }
+  }
+}

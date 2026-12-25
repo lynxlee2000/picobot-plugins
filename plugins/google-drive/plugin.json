@@ -1,0 +1,34 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "google-drive",
+  "displayName": "Google Drive",
+  "version": "1.0.0",
+  "description": "Find files across Drive and read their contents and metadata.",
+  "author": {
+    "name": "PicoBot",
+    "url": "https://github.com/lynxlee2000/picobot-plugins"
+  },
+  "homepage": "https://github.com/lynxlee2000/picobot-plugins/tree/main/plugins/google-drive",
+  "repository": "https://github.com/lynxlee2000/picobot-plugins",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://policies.google.com/privacy",
+  "termsOfServiceUrl": "https://policies.google.com/terms",
+  "keywords": [
+    "google-drive",
+    "drive",
+    "google",
+    "mcp",
+    "files",
+    "workspace",
+    "google-workspace",
+    "云端硬盘"
+  ],
+  "extensions": {
+    "com.sipeed.picoclaw": {
+      "example_prompts": [
+        "Find the latest project brief and link to its source.",
+        "列出最近修改的五个文件，附上链接。"
+      ]
+    }
+  }
+}

@@ -1,44 +1,15 @@
 # Google Docs
 
-Cursor plugin that connects agents to [Google Docs](https://docs.google.com) through Cursor's remote [Model Context Protocol](https://modelcontextprotocol.io/) server.
+Read documents and extract decisions, questions and next steps.
 
-Read document structure and text, create documents, insert and replace text, delete content ranges, and apply paragraph styles.
+Install **Google Docs** from PicoBot, then choose **Sign in** and select a Google account.
+The plugin connects to [Google Workspace MCP](https://developers.google.com/workspace/guides/configure-mcp-servers) at `https://docsmcp.googleapis.com/mcp/v1`.
+The default permissions are `https://www.googleapis.com/auth/documents.readonly`. Your Google Cloud project must enable the product and its MCP API.
+The privacy and terms links in the manifest describe Google’s service. Your chosen Gateway and model provider also process tool results.
 
-## Install
+## Try it
 
-1. Open **Cursor Settings → Plugins**.
-2. Search for **Google Docs**.
-3. Click **Install**, then complete the Google sign-in prompt.
+- Summarize this Google Doc by section and list the open questions.
+- 帮我从这份文档里整理出行动项和负责人。
 
-Or run `/add-plugin google-docs` in chat.
-
-## MCP
-
-```json
-{
-  "mcpServers": {
-    "google-docs": {
-      "type": "http",
-      "url": "https://api.cursor.com/rest-mcp/google-docs/mcp"
-    }
-  }
-}
-```
-
-Auth is OAuth 2.0 against Google. Cursor prompts for Google sign-in when the plugin connects.
-
-## Skill
-
-The bundled `google-docs` skill teaches agents document-authoring conventions: the index contract for safe edits, character and paragraph styling, lists, tables, and images.
-
-## Docs
-
-- Google Docs API: https://developers.google.com/workspace/docs/api/reference/rest
-- Google Workspace overview: https://developers.google.com/workspace
-
-Logo is Google's current official Google Docs product icon, with padding on a transparent background:
-https://www.gstatic.com/images/branding/productlogos/docs_2026/v2/web/192px.svg
-
-## License
-
-MIT
+Derived from [Cursor’s Google Docs plugin](https://github.com/cursor/plugins/tree/3f7f415a493a0d5d42c8a178469f0146e8e7f6a1/third_party/google-docs) v1.1.1. See [LICENSE](LICENSE).

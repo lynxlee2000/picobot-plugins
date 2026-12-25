@@ -1,40 +1,15 @@
 # Google Drive
 
-Cursor plugin that connects agents to [Google Drive](https://drive.google.com) through Cursor's remote [Model Context Protocol](https://modelcontextprotocol.io/) server.
+Find files across Drive and read their contents and metadata.
 
-Search Drive, read file metadata and contents, create or update files, and manage sharing.
+Install **Google Drive** from PicoBot, then choose **Sign in** and select a Google account.
+The plugin connects to [Google Workspace MCP](https://developers.google.com/workspace/guides/configure-mcp-servers) at `https://drivemcp.googleapis.com/mcp/v1`.
+The default permissions are `https://www.googleapis.com/auth/drive.readonly`. Your Google Cloud project must enable the product and its MCP API.
+The privacy and terms links in the manifest describe Google’s service. Your chosen Gateway and model provider also process tool results.
 
-## Install
+## Try it
 
-1. Open **Cursor Settings → Plugins**.
-2. Search for **Google Drive**.
-3. Click **Install**, then complete the Google sign-in prompt.
+- Find the latest project brief and link to its source.
+- 列出最近修改的五个文件，附上链接。
 
-Or run `/add-plugin google-drive` in chat.
-
-## MCP
-
-```json
-{
-  "mcpServers": {
-    "google-drive": {
-      "type": "http",
-      "url": "https://api.cursor.com/rest-mcp/google-drive/mcp"
-    }
-  }
-}
-```
-
-Auth is OAuth 2.0 against Google. Cursor prompts for Google sign-in when the plugin connects.
-
-## Docs
-
-- Google Drive API: https://developers.google.com/workspace/drive/api/reference/rest/v3
-- Google Drive overview: https://developers.google.com/workspace/drive
-
-Logo is the official Google Drive product icon, placed on a white tile with padding so it reads well in the Cursor UI:
-https://www.gstatic.com/images/branding/productlogos/drive_2026/v1/192px.svg
-
-## License
-
-MIT
+Derived from [Cursor’s Google Drive plugin](https://github.com/cursor/plugins/tree/3f7f415a493a0d5d42c8a178469f0146e8e7f6a1/third_party/google-drive) v1.0.1. See [LICENSE](LICENSE).

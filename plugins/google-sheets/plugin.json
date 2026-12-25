@@ -1,0 +1,34 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "google-sheets",
+  "displayName": "Google Sheets",
+  "version": "1.0.0",
+  "description": "Read spreadsheet ranges and compare values across tabs.",
+  "author": {
+    "name": "PicoBot",
+    "url": "https://github.com/lynxlee2000/picobot-plugins"
+  },
+  "homepage": "https://github.com/lynxlee2000/picobot-plugins/tree/main/plugins/google-sheets",
+  "repository": "https://github.com/lynxlee2000/picobot-plugins",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://policies.google.com/privacy",
+  "termsOfServiceUrl": "https://policies.google.com/terms",
+  "keywords": [
+    "google-sheets",
+    "sheets",
+    "google",
+    "mcp",
+    "spreadsheets",
+    "workspace",
+    "google-workspace",
+    "电子表格"
+  ],
+  "extensions": {
+    "com.sipeed.picoclaw": {
+      "example_prompts": [
+        "Compare this month’s sales with last month by region in this sheet.",
+        "检查这份表格中是否有重复项或缺失值。"
+      ]
+    }
+  }
+}

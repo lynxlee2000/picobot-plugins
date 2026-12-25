@@ -1,44 +1,15 @@
 # Google Slides
 
-Cursor plugin that connects agents to [Google Slides](https://slides.google.com) through Cursor's remote [Model Context Protocol](https://modelcontextprotocol.io/) server.
+Review presentations and turn slides into concise speaker notes.
 
-Read presentation structure and text, create presentations, add and reorder slides, insert text boxes, shapes, images, and tables, style text and backgrounds, and render any slide as a PNG thumbnail.
+Install **Google Slides** from PicoBot, then choose **Sign in** and select a Google account.
+The plugin connects to [Google Workspace MCP](https://developers.google.com/workspace/guides/configure-mcp-servers) at `https://slidesmcp.googleapis.com/mcp/v1`.
+The default permissions are `https://www.googleapis.com/auth/presentations.readonly`. Your Google Cloud project must enable the product and its MCP API.
+The privacy and terms links in the manifest describe Google’s service. Your chosen Gateway and model provider also process tool results.
 
-## Install
+## Try it
 
-1. Open **Cursor Settings → Plugins**.
-2. Search for **Google Slides**.
-3. Click **Install**, then complete the Google sign-in prompt.
+- Review this presentation and flag claims that need evidence.
+- 把这份演示文稿整理成逐页演讲提纲。
 
-Or run `/add-plugin google-slides` in chat.
-
-## MCP
-
-```json
-{
-  "mcpServers": {
-    "google-slides": {
-      "type": "http",
-      "url": "https://api.cursor.com/rest-mcp/google-slides/mcp"
-    }
-  }
-}
-```
-
-Auth is OAuth 2.0 against Google. Cursor prompts for Google sign-in when the plugin connects.
-
-## Skill
-
-The bundled `google-slides` skill teaches agents deck-building conventions: object handles and point geometry, layout that avoids clipped images, palette and text styling, and per-slide PNG verification.
-
-## Docs
-
-- Google Slides API: https://developers.google.com/workspace/slides/api/reference/rest
-- Google Workspace overview: https://developers.google.com/workspace
-
-Logo is Google's current official Google Slides product icon, with padding on a transparent background:
-https://www.gstatic.com/images/branding/productlogos/slides_2026/v2/web/192px.svg
-
-## License
-
-MIT
+Derived from [Cursor’s Google Slides plugin](https://github.com/cursor/plugins/tree/3f7f415a493a0d5d42c8a178469f0146e8e7f6a1/third_party/google-slides) v1.1.1. See [LICENSE](LICENSE).

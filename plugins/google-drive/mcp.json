@@ -1,8 +1,9 @@
 {
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/mcp.schema.json",
   "mcpServers": {
     "google-drive": {
-      "type": "http",
-      "url": "https://api.cursor.com/rest-mcp/google-drive/mcp"
+      "type": "streamable-http",
+      "url": "https://drivemcp.googleapis.com/mcp/v1"
     }
   }
 }

@@ -1,8 +1,9 @@
 {
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/mcp.schema.json",
   "mcpServers": {
     "google-sheets": {
-      "type": "http",
-      "url": "https://api.cursor.com/rest-mcp/google-sheets/mcp"
+      "type": "streamable-http",
+      "url": "https://sheetsmcp.googleapis.com/mcp/v1"
     }
   }
 }
