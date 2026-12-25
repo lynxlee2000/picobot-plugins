@@ -191,6 +191,61 @@
       "icon": "assets/icon.svg"
     },
     {
+      "name": "loghub",
+      "displayName": "LogHub",
+      "description": "Query LogHub hot/warm logs (SQL/PPL) and Prometheus metrics, inspect authorized hosts, and validate or preview collection pipelines via Streamable HTTP MCP.",
+      "version": "1.0.0",
+      "author": {
+        "name": "PicoBot",
+        "url": "https://github.com/lynxlee2000/picobot-plugins"
+      },
+      "homepage": "https://github.com/lynxlee2000/picobot-plugins/tree/main/plugins/loghub",
+      "repository": "https://github.com/lynxlee2000/picobot-plugins",
+      "license": "MIT",
+      "keywords": [
+        "loghub",
+        "日志",
+        "日志查询",
+        "指标",
+        "监控",
+        "告警排查",
+        "主机探测",
+        "采集配置",
+        "observability",
+        "logs",
+        "metrics",
+        "prometheus",
+        "promql",
+        "sql",
+        "ppl",
+        "mcp"
+      ],
+      "extensions": {
+        "com.sipeed.picoclaw": {
+          "example_prompts": [
+            "List my accessible LogHub log sources and check error counts over the past hour.",
+            "Find the top 5 services with 5xx responses in the last 30 minutes and summarize the trend.",
+            "Check current Prometheus CPU usage top 5 hosts and recent request rate.",
+            "Inspect authorized hosts, list running services, and preview a Filebeat parser on a sample log."
+          ],
+          "example_prompts_i18n": {
+            "zh-Hans": [
+              "列出我有权查询的 LogHub 日志来源，统计最近一小时各级别日志数量。",
+              "排查最近 30 分钟错误或 5xx 突增的来源，按时间桶分析趋势并给出样例。",
+              "查询当前 Prometheus 中主机 CPU 使用率 Top 5 和接口请求速率。",
+              "查看已授权主机及服务状态，帮我预览并校验一份 Filebeat 日志采集配置。"
+            ]
+          }
+        }
+      },
+      "transports": [
+        "streamable-http"
+      ],
+      "source": "./plugins/loghub",
+      "category": "Developer Tools",
+      "icon": "assets/icon.svg"
+    },
+    {
       "name": "context7",
       "displayName": "Context7",
       "description": "Look up version-specific library documentation and code samples.",

@@ -25,6 +25,7 @@ These packages connect directly to Google Workspace MCP servers. PicoBot manages
 | [Todoist](plugins/todoist) | Productivity | OAuth |
 | [Trello](plugins/trello) | Productivity | OAuth |
 | [GitHub](plugins/github) | Developer Tools | Bearer token · read-only |
+| [LogHub](plugins/loghub) | Developer Tools | Bearer token · Storage & Agent |
 | [Linear](plugins/linear) | Developer Tools | OAuth · read-only |
 | [Context7](plugins/context7) | Developer Tools | Public, optional OAuth or API key |
 | [DeepWiki](plugins/deepwiki) | Developer Tools | Public |
