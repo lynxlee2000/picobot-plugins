@@ -5,7 +5,7 @@
       "type": "streamable-http",
       "url": "http://ubuntu.lan:8088/storage/mcp",
       "extensions": {
-        "com.sipeed.picoclaw": {
+        "io.picobot": {
           "default_auth": "none"
         }
       }
@@ -14,7 +14,7 @@
       "type": "streamable-http",
       "url": "http://ubuntu.lan:8088/agent/mcp",
       "extensions": {
-        "com.sipeed.picoclaw": {
+        "io.picobot": {
           "default_auth": "none"
         }
       }

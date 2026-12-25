@@ -3,7 +3,7 @@
   "name": "context7",
   "displayName": "Context7",
   "description": "Look up version-specific library documentation and code samples.",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "author": {
     "name": "PicoBot",
     "url": "https://github.com/lynxlee2000/picobot-plugins"
@@ -24,7 +24,7 @@
     "mcp"
   ],
   "extensions": {
-    "com.sipeed.picoclaw": {
+    "io.picobot": {
       "example_prompts": [
         "Find the nested route syntax for my version of React Router.",
         "Explain transaction handling using the SQLAlchemy 2 docs.",

@@ -3,7 +3,7 @@
   "name": "feishu",
   "displayName": "飞书",
   "description": "Find Feishu documents and conversations, then trace decisions back to their sources.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": {
     "name": "PicoBot",
     "url": "https://github.com/lynxlee2000/picobot-plugins"
@@ -22,7 +22,7 @@
     "mcp"
   ],
   "extensions": {
-    "com.sipeed.picoclaw": {
+    "io.picobot": {
       "example_prompts": [
         "What did the project group decide this week? Link each decision to its message.",
         "Turn the latest weekly notes into tasks with owners and due dates.",

@@ -3,7 +3,7 @@
   "name": "lark",
   "displayName": "Lark",
   "description": "Search Lark Suite docs and messages for decisions, handoffs and open questions.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": {
     "name": "PicoBot",
     "url": "https://github.com/lynxlee2000/picobot-plugins"
@@ -22,7 +22,7 @@
     "mcp"
   ],
   "extensions": {
-    "com.sipeed.picoclaw": {
+    "io.picobot": {
       "example_prompts": [
         "Which questions from this week's handoffs are still unanswered?",
         "Write a bilingual summary of the latest product decision document.",

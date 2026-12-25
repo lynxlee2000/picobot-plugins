@@ -3,7 +3,7 @@
   "name": "excalidraw",
   "displayName": "Excalidraw",
   "description": "Plan editable flowcharts, sequence diagrams and system sketches.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": {
     "name": "PicoBot",
     "url": "https://github.com/lynxlee2000/picobot-plugins"
@@ -23,7 +23,7 @@
     "mcp"
   ],
   "extensions": {
-    "com.sipeed.picoclaw": {
+    "io.picobot": {
       "example_prompts": [
         "Sketch the order lifecycle from checkout to refund.",
         "Diagram the relationship between a browser, gateway and service.",

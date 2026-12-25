@@ -5,7 +5,7 @@
       "type": "streamable-http",
       "url": "http://192.168.105.237/api/metrics/mcp",
       "extensions": {
-        "com.sipeed.picoclaw": {
+        "io.picobot": {
           "default_auth": "none"
         }
       }
@@ -14,7 +14,7 @@
       "type": "streamable-http",
       "url": "http://192.168.105.237/api/work-ticket/mcp",
       "extensions": {
-        "com.sipeed.picoclaw": {
+        "io.picobot": {
           "default_auth": "none"
         }
       }

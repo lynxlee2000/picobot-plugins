@@ -3,7 +3,7 @@
   "name": "posthog-mcp",
   "displayName": "PostHog",
   "description": "Analyze conversion, retention and usage trends in a PostHog project.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": {
     "name": "PicoBot",
     "url": "https://github.com/lynxlee2000/picobot-plugins"
@@ -24,7 +24,7 @@
     "mcp"
   ],
   "extensions": {
-    "com.sipeed.picoclaw": {
+    "io.picobot": {
       "example_prompts": [
         "Compare signup-to-activation conversion across the last two weeks.",
         "Which step loses the most people during onboarding?",

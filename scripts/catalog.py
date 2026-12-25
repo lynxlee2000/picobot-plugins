@@ -5,6 +5,20 @@ import re
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
+NAMESPACE = 'io.picobot'
+
+
+def picobot_extension(document, location):
+    """Reject misplaced metadata before writing a catalog missing prompts or auth hints."""
+    extensions = document.get('extensions', {})
+    if not isinstance(extensions, dict) or set(extensions) - {NAMESPACE}:
+        raise ValueError(f'Use only {NAMESPACE} in {location} extensions')
+    metadata = extensions.get(NAMESPACE, {})
+    if not isinstance(metadata, dict):
+        raise ValueError(f'Expected an object for {NAMESPACE} in {location}')
+    return metadata
+
+
 # Preserve curated order across categories in the limited all-sources view.
 categories = json.loads((ROOT / 'categories.json').read_text(encoding='utf-8'))
 folders = {p.name for p in (ROOT / 'plugins').iterdir() if p.is_dir()}
@@ -32,7 +46,7 @@ for slug, category in categories.items():
     for key in ('privacyPolicyUrl', 'termsOfServiceUrl'):
         if key in manifest:
             item[key] = manifest[key]
-    ext = manifest.get('extensions', {}).get('com.sipeed.picoclaw', {})
+    ext = picobot_extension(manifest, f'{name}/plugin.json')
     preview = {key: ext[key] for key in ('example_prompts', 'example_prompts_i18n') if key in ext}
     if preview:
         variants = [preview.get('example_prompts', []), *preview.get('example_prompts_i18n', {}).values()]
@@ -40,13 +54,15 @@ for slug, category in categories.items():
             if not isinstance(prompts, list) or len(prompts) > 6 or any(
                     not isinstance(p, str) or not 1 <= len(p.strip()) <= 400 for p in prompts):
                 raise ValueError(f'Invalid example prompts for {name}')
-        item['extensions'] = {'com.sipeed.picoclaw': preview}
+        item['extensions'] = {NAMESPACE: preview}
     if not (folder / 'mcp.json').exists() and not list((folder / 'skills').glob('*/SKILL.md')):
         raise ValueError(f'No MCP server or skill in {name}')
     if (folder / 'mcp.json').exists():
         servers = json.loads((folder / 'mcp.json').read_text())['mcpServers']
         if not servers:
             raise ValueError(f'Empty MCP configuration for {name}')
+        for server, spec in servers.items():
+            picobot_extension(spec, f'{name}/mcp.json ({server})')
         item['transports'] = sorted({s['type'] for s in servers.values()})
     item.update(source='./plugins/' + name, category=category,
                 icon=icon.relative_to(folder).as_posix())

@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
   "name": "google-sheets",
   "displayName": "Google Sheets",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Read spreadsheet ranges and compare values across tabs.",
   "author": {
     "name": "PicoBot",
@@ -24,7 +24,7 @@
     "电子表格"
   ],
   "extensions": {
-    "com.sipeed.picoclaw": {
+    "io.picobot": {
       "example_prompts": [
         "Compare monthly sales by region in this sheet.",
         "Check this table for duplicates and missing values.",

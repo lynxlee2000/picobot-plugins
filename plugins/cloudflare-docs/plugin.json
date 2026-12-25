@@ -3,7 +3,7 @@
   "name": "cloudflare-docs",
   "displayName": "Cloudflare Docs",
   "description": "Find Workers examples, storage limits and Pages migration guidance.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": {
     "name": "PicoBot",
     "url": "https://github.com/lynxlee2000/picobot-plugins"
@@ -23,7 +23,7 @@
     "mcp"
   ],
   "extensions": {
-    "com.sipeed.picoclaw": {
+    "io.picobot": {
       "example_prompts": [
         "Compare Workers KV, D1 and R2 for my workload.",
         "Outline the migration from Pages to Workers.",

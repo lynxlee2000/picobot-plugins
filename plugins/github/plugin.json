@@ -3,7 +3,7 @@
   "name": "github",
   "displayName": "GitHub",
   "description": "Review pull requests, issues and releases. Choose Bearer Token in authentication settings for read-only access.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": {
     "name": "PicoBot",
     "url": "https://github.com/lynxlee2000/picobot-plugins"
@@ -26,7 +26,7 @@
     "mcp"
   ],
   "extensions": {
-    "com.sipeed.picoclaw": {
+    "io.picobot": {
       "example_prompts": [
         "Compare the latest two releases and flag compatibility risks.",
         "List pull requests awaiting my review, oldest first.",

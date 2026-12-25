@@ -1,3 +1,7 @@
+# PicoBot 1.0.2
+
+Use `io.picobot` for example prompts.
+
 # PicoBot 1.0.1
 
 Add English and Simplified Chinese examples to the catalog and installed package.

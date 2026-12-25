@@ -3,7 +3,7 @@
   "name": "aws-knowledge",
   "displayName": "AWS Knowledge",
   "description": "Search AWS documentation and check which services are available in each region.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": {
     "name": "PicoBot",
     "url": "https://github.com/lynxlee2000/picobot-plugins"
@@ -23,7 +23,7 @@
     "mcp"
   ],
   "extensions": {
-    "com.sipeed.picoclaw": {
+    "io.picobot": {
       "example_prompts": [
         "Compare when to use SQS and EventBridge.",
         "Check which Asia Pacific regions offer this AWS service.",

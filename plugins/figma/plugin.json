@@ -3,7 +3,7 @@
   "name": "figma",
   "displayName": "Figma",
   "description": "Inspect frames, components and design tokens in a linked Figma file.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": {
     "name": "PicoBot",
     "url": "https://github.com/lynxlee2000/picobot-plugins"
@@ -24,7 +24,7 @@
     "mcp"
   ],
   "extensions": {
-    "com.sipeed.picoclaw": {
+    "io.picobot": {
       "example_prompts": [
         "Extract typography, colors and spacing from this Figma frame.",
         "Break this screen into reusable components and states.",

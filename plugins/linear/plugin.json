@@ -3,7 +3,7 @@
   "name": "linear",
   "displayName": "Linear",
   "description": "Track issues, blockers and cycle progress through Linear's read-only endpoint.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": {
     "name": "PicoBot",
     "url": "https://github.com/lynxlee2000/picobot-plugins"
@@ -24,7 +24,7 @@
     "mcp"
   ],
   "extensions": {
-    "com.sipeed.picoclaw": {
+    "io.picobot": {
       "example_prompts": [
         "List blocked issues in the current cycle with dependencies and owners.",
         "Summarize work completed this week by project.",

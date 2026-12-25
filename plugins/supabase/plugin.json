@@ -3,7 +3,7 @@
   "name": "supabase",
   "displayName": "Supabase",
   "description": "Inspect schemas and explore database relationships using Supabase read-only mode.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": {
     "name": "PicoBot",
     "url": "https://github.com/lynxlee2000/picobot-plugins"
@@ -23,7 +23,7 @@
     "mcp"
   ],
   "extensions": {
-    "com.sipeed.picoclaw": {
+    "io.picobot": {
       "example_prompts": [
         "Map the tables and foreign keys in this development database.",
         "Which fields could measure new users per week?",

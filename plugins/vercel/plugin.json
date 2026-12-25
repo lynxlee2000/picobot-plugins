@@ -3,7 +3,7 @@
   "name": "vercel",
   "displayName": "Vercel",
   "description": "Inspect deployments, build logs and preview environments for Vercel projects.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": {
     "name": "PicoBot",
     "url": "https://github.com/lynxlee2000/picobot-plugins"
@@ -24,7 +24,7 @@
     "mcp"
   ],
   "extensions": {
-    "com.sipeed.picoclaw": {
+    "io.picobot": {
       "example_prompts": [
         "Find the first actionable error in the latest failed deployment.",
         "Compare the commits behind the latest preview and production deployments.",

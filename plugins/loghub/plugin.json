@@ -3,7 +3,7 @@
   "name": "loghub",
   "displayName": "LogHub",
   "description": "Query LogHub hot/warm logs (SQL/PPL) and Prometheus metrics, inspect authorized hosts, and validate or preview collection pipelines via Streamable HTTP MCP.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": {
     "name": "PicoBot",
     "url": "https://github.com/lynxlee2000/picobot-plugins"
@@ -30,7 +30,7 @@
     "mcp"
   ],
   "extensions": {
-    "com.sipeed.picoclaw": {
+    "io.picobot": {
       "example_prompts": [
         "List my accessible LogHub log sources and check error counts over the past hour.",
         "Find the top 5 services with 5xx responses in the last 30 minutes and summarize the trend.",

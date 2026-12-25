@@ -3,7 +3,7 @@
   "name": "huggingface",
   "displayName": "Hugging Face",
   "description": "Find model cards, compare datasets and follow machine learning papers.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": {
     "name": "PicoBot",
     "url": "https://github.com/lynxlee2000/picobot-plugins"
@@ -25,7 +25,7 @@
     "mcp"
   ],
   "extensions": {
-    "com.sipeed.picoclaw": {
+    "io.picobot": {
       "example_prompts": [
         "Compare three open embedding models for Chinese retrieval.",
         "Find multilingual question answering datasets with explicit licenses.",

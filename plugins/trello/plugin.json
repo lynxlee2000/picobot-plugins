@@ -3,7 +3,7 @@
   "name": "trello",
   "displayName": "Trello",
   "description": "Review boards, find stalled cards and prepare a standup from current work.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": {
     "name": "PicoBot",
     "url": "https://github.com/lynxlee2000/picobot-plugins"
@@ -23,7 +23,7 @@
     "mcp"
   ],
   "extensions": {
-    "com.sipeed.picoclaw": {
+    "io.picobot": {
       "example_prompts": [
         "Which cards on this board have had no activity for a week?",
         "List the unfinished cards due this week.",

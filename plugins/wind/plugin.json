@@ -3,7 +3,7 @@
   "name": "wind",
   "displayName": "Wind",
   "description": "Monitor wind farm SCADA metrics and trends, inspect turbine subsystems and active alarms, manage alarm rules, and handle disposition todos and OMS wind mechanical work tickets via Streamable HTTP MCP.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": {
     "name": "PicoBot",
     "url": "https://github.com/lynxlee2000/picobot-plugins"
@@ -35,7 +35,7 @@
     "mcp"
   ],
   "extensions": {
-    "com.sipeed.picoclaw": {
+    "io.picobot": {
       "example_prompts": [
         "Show the wind farm overview and summarize all currently active SCADA alarms by turbine and severity.",
         "Inspect turbine 3 subsystem readings (SCADA Web, fire, bolt, CMS vibration) and list any active subsystem alarms.",

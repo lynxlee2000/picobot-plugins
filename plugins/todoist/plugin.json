@@ -3,7 +3,7 @@
   "name": "todoist",
   "displayName": "Todoist",
   "description": "Plan your day, break projects into tasks and review overdue work.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": {
     "name": "PicoBot",
     "url": "https://github.com/lynxlee2000/picobot-plugins"
@@ -23,7 +23,7 @@
     "mcp"
   ],
   "extensions": {
-    "com.sipeed.picoclaw": {
+    "io.picobot": {
       "example_prompts": [
         "Order today's tasks by priority and estimated effort.",
         "Suggest which tasks overdue by a week could be rescheduled.",

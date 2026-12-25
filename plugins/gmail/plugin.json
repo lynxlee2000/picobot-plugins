@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
   "name": "gmail",
   "displayName": "Gmail",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Search and summarize mail, then send messages you approve.",
   "author": {
     "name": "PicoBot",
@@ -23,7 +23,7 @@
     "邮件"
   ],
   "extensions": {
-    "com.sipeed.picoclaw": {
+    "io.picobot": {
       "example_prompts": [
         "Summarize unread mail from this week and flag deadlines.",
         "Which conversations are still waiting for my reply?",

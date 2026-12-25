@@ -56,12 +56,12 @@ The first six packages are adapted from [cursor/plugins](https://github.com/curs
 
 ## Example prompts
 
-Keep prompt suggestions in `plugin.json`. The catalog generator copies the preview fields and excludes hooks. Use up to six short prompts per language, each at most 400 characters. The default list is shown when a translation is unavailable.
+Use `io.picobot` as the extension key in both `plugin.json` and `mcp.json`. Keep prompt suggestions in `plugin.json`. The catalog generator copies the preview fields and excludes hooks. Use up to six short prompts per language, each at most 400 characters. The default list is shown when a translation is unavailable.
 
 ```json
 {
   "extensions": {
-    "com.sipeed.picoclaw": {
+    "io.picobot": {
       "example_prompts": ["Summarize unread mail from this week."],
       "example_prompts_i18n": {
         "zh-Hans": ["整理本周未读邮件。"]

@@ -3,7 +3,7 @@
   "name": "notion",
   "displayName": "Notion",
   "description": "Search your workspace, compare pages and turn meeting notes into project plans.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": {
     "name": "PicoBot",
     "url": "https://github.com/lynxlee2000/picobot-plugins"
@@ -23,7 +23,7 @@
     "mcp"
   ],
   "extensions": {
-    "com.sipeed.picoclaw": {
+    "io.picobot": {
       "example_prompts": [
         "Group the product documents updated this week by project.",
         "Separate decisions from action items in these meeting notes.",

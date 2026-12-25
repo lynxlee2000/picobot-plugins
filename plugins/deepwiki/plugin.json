@@ -3,7 +3,7 @@
   "name": "deepwiki",
   "displayName": "DeepWiki",
   "description": "Explore the structure and implementation of public GitHub repositories.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": {
     "name": "PicoBot",
     "url": "https://github.com/lynxlee2000/picobot-plugins"
@@ -24,7 +24,7 @@
     "mcp"
   ],
   "extensions": {
-    "com.sipeed.picoclaw": {
+    "io.picobot": {
       "example_prompts": [
         "Trace how golang/go handles an incoming HTTP request.",
         "Map the persistence modules in redis/redis.",

@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
   "name": "google-slides",
   "displayName": "Google Slides",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Review presentations and turn slides into concise speaker notes.",
   "author": {
     "name": "PicoBot",
@@ -24,7 +24,7 @@
     "幻灯片"
   ],
   "extensions": {
-    "com.sipeed.picoclaw": {
+    "io.picobot": {
       "example_prompts": [
         "Flag claims that need more evidence in this presentation.",
         "Write a short talk track for each slide.",
