@@ -6,7 +6,7 @@ Look up version-specific library documentation and code samples.
 
 In PicoBot, choose **Plugins → PicoBot → Context7** and install the package.
 
-Use OAuth for an authenticated session. The public endpoint also offers limited unauthenticated use. For API key access choose **Configure authentication → Bearer Token** and save the key in PicoBot. Never send the key in a chat.
+Try the public tools first. Anonymous requests are rate limited. For a previously configured installation, choose **Configure authentication → None** to use public access. Select **OAuth** to sign in. For API key access choose **Configure authentication → Bearer Token** and save the key in PicoBot. Never send the key in a chat.
 
 [Service documentation](https://context7.com/docs/resources/all-clients) · [Privacy](https://context7.com/privacy) · [Terms](https://context7.com/terms)
 

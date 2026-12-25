@@ -3,7 +3,7 @@
   "name": "context7",
   "displayName": "Context7",
   "description": "Look up version-specific library documentation and code samples.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": {
     "name": "PicoBot",
     "url": "https://github.com/lynxlee2000/picobot-plugins"

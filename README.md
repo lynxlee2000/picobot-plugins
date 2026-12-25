@@ -26,7 +26,7 @@ These packages connect directly to Google Workspace MCP servers. PicoBot manages
 | [Trello](plugins/trello) | Productivity | OAuth |
 | [GitHub](plugins/github) | Developer Tools | Bearer token · read-only |
 | [Linear](plugins/linear) | Developer Tools | OAuth · read-only |
-| [Context7](plugins/context7) | Developer Tools | OAuth or API key |
+| [Context7](plugins/context7) | Developer Tools | Public, optional OAuth or API key |
 | [DeepWiki](plugins/deepwiki) | Developer Tools | Public |
 | [Microsoft Learn](plugins/microsoft-learn) | Developer Tools | Public |
 | [AWS Knowledge](plugins/aws-knowledge) | Developer Tools | Public |
