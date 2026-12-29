@@ -191,6 +191,54 @@
       "icon": "assets/icon.svg"
     },
     {
+      "name": "gitlab",
+      "displayName": "GitLab CE",
+      "description": "Manage self-hosted GitLab CE 10 via REST v4. Developer mode enables writes and confirmed merges by default. Requires Node.js 20+.",
+      "version": "1.1.0",
+      "author": {
+        "name": "PicoBot",
+        "url": "https://github.com/lynxlee2000/picobot-plugins"
+      },
+      "homepage": "https://github.com/lynxlee2000/picobot-plugins/tree/main/plugins/gitlab",
+      "repository": "https://github.com/lynxlee2000/picobot-plugins",
+      "license": "MIT",
+      "keywords": [
+        "gitlab",
+        "zereight",
+        "merge requests",
+        "issues",
+        "代码审查",
+        "周报",
+        "开发模式",
+        "合并请求",
+        "流水线"
+      ],
+      "extensions": {
+        "io.picobot": {
+          "example_prompts": [
+            "Review this GitLab merge request for regressions.",
+            "Summarize commits on the default branch this week.",
+            "Find failed jobs in the latest pipeline.",
+            "Open an MR for my feature branch and summarize the changes."
+          ],
+          "example_prompts_i18n": {
+            "zh-Hans": [
+              "审查这个 GitLab 合并请求，指出可能的回归。",
+              "按作者汇总本周默认分支的提交，生成周报。",
+              "找出最近一次流水线中失败的任务。",
+              "为当前功能分支创建合并请求，并总结改动。"
+            ]
+          }
+        }
+      },
+      "transports": [
+        "stdio"
+      ],
+      "source": "./plugins/gitlab",
+      "category": "Developer Tools",
+      "icon": "assets/icon.svg"
+    },
+    {
       "name": "loghub",
       "displayName": "LogHub",
       "description": "Query LogHub hot/warm logs (SQL/PPL) and Prometheus metrics, inspect authorized hosts, and validate or preview collection pipelines via Streamable HTTP MCP.",
