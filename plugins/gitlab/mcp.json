@@ -4,7 +4,7 @@
     "gitlab": {
       "type": "stdio",
       "command": "node",
-      "args": ["${PLUGIN_ROOT}/server.mjs"]
+      "args": ["--preserve-symlinks-main", "--preserve-symlinks", "${PLUGIN_ROOT}/server.mjs"]
     }
   }
 }

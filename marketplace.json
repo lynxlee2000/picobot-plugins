@@ -194,7 +194,7 @@
       "name": "gitlab",
       "displayName": "GitLab CE",
       "description": "Manage self-hosted GitLab CE 10 via REST v4. Developer mode enables writes and confirmed merges by default. Requires Node.js 20+.",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "author": {
         "name": "PicoBot",
         "url": "https://github.com/lynxlee2000/picobot-plugins"

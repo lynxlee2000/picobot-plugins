@@ -224,7 +224,7 @@ async function handle(line) {
     case 'initialize':
       reply.result = {
         protocolVersion: request.params?.protocolVersion ?? '2025-06-18', capabilities: { tools: {} },
-        serverInfo: { name: 'gitlab', version: '1.1.0' }
+        serverInfo: { name: 'gitlab', version: '1.1.1' }
       }
       break
     case 'ping': reply.result = {}; break

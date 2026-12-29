@@ -2,7 +2,7 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import { createServer } from 'node:http'
 import { spawn } from 'node:child_process'
-import { mkdtemp, writeFile, rm } from 'node:fs/promises'
+import { mkdtemp, readFile, writeFile, rm } from 'node:fs/promises'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { createInterface } from 'node:readline'
@@ -27,7 +27,12 @@ test('PicoBot stdio client against GitLab CE 10 REST fixtures', async t => {
     res.end(JSON.stringify(body))
   })
   await new Promise(resolve => server.listen(0, '127.0.0.1', resolve))
-  const child = spawn(process.execPath, [fileURLToPath(new URL('server.mjs', import.meta.url))],
+  const root = fileURLToPath(new URL('.', import.meta.url))
+  const manifest = JSON.parse(await readFile(join(root, 'mcp.json'), 'utf8'))
+  const args = manifest.mcpServers.gitlab.args.map(arg => arg.replace('${PLUGIN_ROOT}', root))
+  // The macOS Gateway sandbox forbids realpath probes of the plugin's ancestors.
+  for (const flag of ['--preserve-symlinks-main', '--preserve-symlinks']) assert.ok(args.includes(flag))
+  const child = spawn(process.execPath, args,
     { env: { PLUGIN_DATA: dir }, stdio: ['pipe', 'pipe', 'inherit'] })
   t.after(async () => {
     child.kill()
