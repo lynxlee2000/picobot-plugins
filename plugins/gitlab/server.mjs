@@ -91,7 +91,18 @@ write('update_file', 'Commit a change to an existing text file.', 'PUT',
 write('delete_branch', 'Confirm deletion of a non-default, unprotected branch.', 'DELETE',
   branches + '/:branch', { ...project, branch: text }, {}, {}, { mode: 'full', confirm: true })
 
+// A host configuration is one complete connection. Never pair a new URL
+// with a token left in a previous installation's connection file.
+const managed = Object.hasOwn(process.env, 'GITLAB_API_URL') &&
+  !process.env.GITLAB_API_URL.startsWith('${user_config.')
+
 async function settings() {
+  if (managed) return {
+    url: process.env.GITLAB_API_URL,
+    token: process.env.GITLAB_PERSONAL_ACCESS_TOKEN,
+    mode: process.env.GITLAB_PERMISSION_MODE || 'developer',
+    allow_http: process.env.GITLAB_ALLOW_HTTP === 'true'
+  }
   try {
     return JSON.parse(await readFile(join(process.env.PLUGIN_DATA, 'connection.json'), 'utf8'))
   } catch (error) {
@@ -215,6 +226,14 @@ async function request(url, token, method = 'GET', body, paginate = false) {
     ? { items: data, next_page: response.headers.get('x-next-page') ?? null } : data
 }
 
+async function verifyConnection() {
+  const config = await settings()
+  permission(config)
+  const { base, token } = connection(config)
+  const user = await request(base + '/user', token)
+  if (!Number.isInteger(user?.id) || user.id < 1) throw Error('Invalid GitLab user')
+}
+
 async function handle(line) {
   let request
   try { request = JSON.parse(line) } catch { return }
@@ -222,9 +241,15 @@ async function handle(line) {
   const reply = { jsonrpc: '2.0', id: request.id }
   switch (request.method) {
     case 'initialize':
+      if (managed) {
+        try { await verifyConnection() } catch {
+          reply.error = { code: -32001, message: 'Unable to verify the GitLab connection. Check the address and credentials.' }
+          break
+        }
+      }
       reply.result = {
         protocolVersion: request.params?.protocolVersion ?? '2025-06-18', capabilities: { tools: {} },
-        serverInfo: { name: 'gitlab', version: '1.1.1' }
+        serverInfo: { name: 'gitlab', version: '1.2.0' }
       }
       break
     case 'ping': reply.result = {}; break

@@ -1,3 +1,7 @@
+# 1.2.0
+
+Configure the GitLab URL, access token and permissions in PicoBot. The connection is checked before tools are loaded. Existing file-based installations need to enter their details once in the new form.
+
 # 1.1.1
 
 Preserve the entry point and import paths so Node.js can load the plugin inside the macOS Gateway sandbox without probing parent directories.

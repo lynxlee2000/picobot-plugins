@@ -2,26 +2,28 @@
 
 Developer connector for self-managed GitLab CE 10.0.0 REST v4. Requires Node.js 20+ on the Gateway PATH. No npm install or GitLab-side extension is required.
 
-## Install locally
+## Connect in PicoBot
 
-From this directory on the Gateway host, run
+Install the plugin and open **Settings → Plugins → GitLab CE → Set up**.
+Enter the instance URL and a personal access token with the GitLab `api` scope.
+Use a dedicated account with the minimum project access needed. Select the mode
+and save. The plugin checks `GET /api/v4/user` at startup before exposing tools.
+Only use the HTTP option on a trusted network. HTTP sends the token unencrypted.
 
-```sh
-picobot plugin validate .
-picobot plugin add gitlab --path "$PWD" --enable
-picobot plugin test gitlab
-python3 configure.py https://gitlab.example.org
-```
+Use **Service settings** to rotate the token or change modes. Enter a new token
+when changing the instance address. Anyone allowed to use this plugin shares
+the connected account's access. Returned data may reach your model provider.
 
-Restart the Gateway after first enabling the plugin. The test checks tool discovery without calling GitLab. To verify the account, ask PicoBot to find a known project, then read a known MR by its project-local IID.
+## Upgrading
 
-Use a dedicated account with the minimum project access needed. The setup helper prompts for a personal access token without echoing it. It stores the URL and token together in a local plaintext file with permissions 0600 under `~/.picobot/plugin-data/gitlab/connection.json`. For custom data roots or installation IDs pass `--data-dir /path/to/plugin-data/installed-id`. Run setup again to rotate the token. Removing the plugin leaves its data intact. Revoke the token and remove the file when retiring the connector.
-
-HTTPS is the default. Only on a trusted network, `python3 configure.py http://gitlab.internal --allow-http` permits unencrypted traffic. Never send a token over public HTTP. Redirects are rejected. Anyone allowed to use this plugin can read the connected account's accessible projects. Returned code and discussions can reach your configured model provider.
+Gateways supporting server inputs store credentials separately from the package.
+If you used configure.py before, enter your existing connection details in PicoBot.
+It never reads a token from the old connection file for a new URL. After confirming
+the new setup, remove the legacy connection.json from the plugin data directory.
+For older hosts without input support, the standalone server still supports
+`python3 configure.py https://gitlab.example.org` in this source directory.
 
 ## Permissions
-
-Select a mode with `python3 configure.py https://gitlab.example.org --mode developer`. The helper preserves the selected mode when rotating credentials. You can also change the `mode` field in connection.json. Restart Gateway to refresh tool discovery. Access is checked again on every call. GitLab permissions still apply.
 
 | Mode | Tools | Operations |
 | --- | --- | --- |

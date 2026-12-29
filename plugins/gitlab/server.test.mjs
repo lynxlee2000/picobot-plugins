@@ -191,3 +191,30 @@ test('PicoBot stdio client against GitLab CE 10 REST fixtures', async t => {
     assert.equal(requests.length, count + 4)
   })
 })
+
+test('host inputs verify the selected account before initialize', async t => {
+  const server = createServer((req, res) => {
+    assert.equal(req.url, '/path/api/v4/user')
+    if (req.headers['private-token'] === 'good-fixture') res.end('{"id":21}')
+    else { res.writeHead(401); res.end('bad-fixture') }
+  })
+  await new Promise(resolve => server.listen(0, '127.0.0.1', resolve))
+  t.after(() => server.close())
+  const url = 'http://127.0.0.1:' + server.address().port + '/path'
+  for (const [token, http, ok] of [['good-fixture', 'true', true], ['bad-fixture', 'true', false], ['good-fixture', 'false', false]]) {
+    const child = spawn(process.execPath, [fileURLToPath(new URL('server.mjs', import.meta.url))], {
+      env: { GITLAB_API_URL: url, GITLAB_PERSONAL_ACCESS_TOKEN: token, GITLAB_PERMISSION_MODE: 'readonly', GITLAB_ALLOW_HTTP: http }
+    })
+    t.after(() => child.kill())
+    const replies = createInterface({ input: child.stdout })[Symbol.asyncIterator]()
+    child.stdin.write('{"jsonrpc":"2.0","id":1,"method":"initialize"}\n')
+    const { value } = await replies.next()
+    assert.ok(!value.includes(token))
+    assert.equal(!!JSON.parse(value).result, ok)
+    if (ok) {
+      child.stdin.write('{"jsonrpc":"2.0","id":2,"method":"tools/list"}\n')
+      assert.equal(JSON.parse((await replies.next()).value).result.tools.length, 15)
+    }
+    child.stdin.end()
+  }
+})

@@ -4,7 +4,82 @@
     "gitlab": {
       "type": "stdio",
       "command": "node",
-      "args": ["--preserve-symlinks-main", "--preserve-symlinks", "${PLUGIN_ROOT}/server.mjs"]
+      "args": [
+        "--preserve-symlinks-main",
+        "--preserve-symlinks",
+        "${PLUGIN_ROOT}/server.mjs"
+      ],
+      "env": {
+        "GITLAB_API_URL": "${user_config.endpoint}",
+        "GITLAB_PERSONAL_ACCESS_TOKEN": "${user_config.token}",
+        "GITLAB_PERMISSION_MODE": "${user_config.mode}",
+        "GITLAB_ALLOW_HTTP": "${user_config.allow_http}"
+      },
+      "extensions": {
+        "io.picobot": {
+          "user_config": {
+            "endpoint": {
+              "order": 1,
+              "type": "url",
+              "title": "GitLab URL",
+              "titles": {
+                "zh-Hans": "GitLab 地址"
+              },
+              "description": "Enter the instance URL, including its port or path if needed.",
+              "descriptions": {
+                "zh-Hans": "填写实例地址，可包含端口和子路径。"
+              },
+              "required": true
+            },
+            "token": {
+              "order": 2,
+              "type": "string",
+              "title": "Personal access token",
+              "titles": {
+                "zh-Hans": "个人访问令牌"
+              },
+              "description": "Create a token with the api scope in GitLab profile settings.",
+              "descriptions": {
+                "zh-Hans": "在 GitLab 个人设置的 Access Tokens 中创建具有 api 权限的令牌。"
+              },
+              "required": true,
+              "sensitive": true
+            },
+            "mode": {
+              "order": 3,
+              "type": "string",
+              "title": "Permission mode",
+              "titles": {
+                "zh-Hans": "权限模式"
+              },
+              "description": "Choose read-only, developer with confirmed merges, or full access.",
+              "descriptions": {
+                "zh-Hans": "只读仅查询，开发模式允许写入和确认后合并，完整模式还可改文件和删分支。"
+              },
+              "required": true,
+              "choices": [
+                "readonly",
+                "developer",
+                "full"
+              ],
+              "default": "developer"
+            },
+            "allow_http": {
+              "order": 4,
+              "type": "boolean",
+              "title": "Allow HTTP on a trusted network",
+              "titles": {
+                "zh-Hans": "允许可信网络使用 HTTP"
+              },
+              "description": "HTTP sends your token unencrypted. Use HTTPS on public networks.",
+              "descriptions": {
+                "zh-Hans": "HTTP 会明文发送令牌，公网请使用 HTTPS。"
+              },
+              "default": false
+            }
+          }
+        }
+      }
     }
   }
 }
